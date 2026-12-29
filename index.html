@@ -988,16 +988,25 @@
             return false;
         }
 
-        async function saveVaultsToServer() {
+      async function saveVaultsToServer() {
             try {
-                await fetch(`${WORKER_API_URL}/api/admin/vaults`, {
+                const res = await fetch(`${WORKER_API_URL}/api/admin/vaults`, {
                     method: 'POST',
                     headers: getAdminHeaders(true),
                     body: JSON.stringify({ vaults: state.vaults })
                 });
-            } catch (e) {}
+                const data = await res.json().catch(() => null);
+                if (!res.ok || !data || !data.ok) {
+                    showToast('Lỗi đồng bộ kho lên server: ' + (data?.error || res.status), 'error');
+                    return false;
+                }
+                showToast('Đã đồng bộ kho key lên Firebase!');
+                return true;
+            } catch (e) {
+                showToast('Không thể kết nối Worker để lưu kho key!', 'error');
+                return false;
+            }
         }
-
         function formatAnnouncementHtml(rawText) {
             const safe = escapeHtml(rawText || '');
             const withLinks = safe.replace(/(https?:\/\/[^\s<]+)/gi, (url) =>

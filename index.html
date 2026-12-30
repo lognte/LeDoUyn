@@ -1,4 +1,4 @@
-html_code = r'''<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="vi" class="dark">
 <head>
     <meta charset="UTF-8">
@@ -70,7 +70,6 @@ html_code = r'''<!DOCTYPE html>
         .no-scrollbar::-webkit-scrollbar { display: none; }
         .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
 
-        /* Light Theme */
         html.light body {
             background-color: #f8fafc;
             color: #0f172a;
@@ -96,14 +95,11 @@ html_code = r'''<!DOCTYPE html>
     </style>
 </head>
 <body class="antialiased">
-    <!-- Toast Container -->
     <div id="toast-container" class="fixed top-4 right-4 z-[120] flex flex-col gap-2 max-w-sm w-full pointer-events-none px-3 sm:px-0"></div>
 
     <div class="min-h-screen flex flex-col lg:flex-row max-w-[1440px] mx-auto">
-        <!-- ==================== SIDEBAR ==================== -->
         <aside class="lg:w-72 shrink-0 lg:min-h-screen lg:sticky lg:top-0 p-4 lg:p-6 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-slate-800/70 bg-[#080b16]/85 backdrop-blur-xl z-30">
             <div class="space-y-5">
-                <!-- Brand Logo -->
                 <div class="flex items-center justify-between">
                     <div id="brand-logo" class="flex items-center gap-3 select-none">
                         <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-violet-600 via-indigo-500 to-cyan-400 flex items-center justify-center text-white font-black text-lg shadow-lg shadow-violet-500/30">
@@ -127,7 +123,6 @@ html_code = r'''<!DOCTYPE html>
                     </div>
                 </div>
 
-                <!-- Theme Toggle Desktop -->
                 <button onclick="toggleTheme()" class="hidden lg:flex w-full items-center justify-between px-3.5 py-2.5 rounded-xl border border-slate-700/70 bg-slate-800/50 hover:bg-slate-800 text-slate-200 text-xs font-bold transition-all cursor-pointer">
                     <span class="flex items-center gap-2.5">
                         <i class="theme-icon fa-solid fa-sun text-amber-400 text-sm"></i>
@@ -136,7 +131,6 @@ html_code = r'''<!DOCTYPE html>
                     <span class="font-mono text-[10px] opacity-60">Light / Dark</span>
                 </button>
 
-                <!-- 3D Holographic Wallet Card -->
                 <div id="wallet-card" class="holo-wallet member-theme rounded-2xl p-4 sm:p-5 text-white transition-all duration-300">
                     <div class="relative z-10 space-y-3.5">
                         <div class="flex items-center justify-between">
@@ -152,7 +146,6 @@ html_code = r'''<!DOCTYPE html>
                             </button>
                         </div>
 
-                        <!-- Switch Role -->
                         <div class="grid grid-cols-2 gap-1 bg-black/35 p-1 rounded-xl border border-white/10">
                             <button id="role-btn-retail" onclick="switchRole('retail')" class="py-1.5 rounded-lg text-[11px] font-bold bg-cyan-400 text-slate-950 transition-all cursor-pointer">Khách Lẻ</button>
                             <button id="role-btn-ctv" onclick="switchRole('ctv')" class="py-1.5 rounded-lg text-[11px] font-bold text-slate-400 opacity-70 transition-all cursor-not-allowed flex items-center justify-center gap-1" title="Chỉ dành cho tài khoản đã được Admin nâng hạng CTV">
@@ -190,7 +183,6 @@ html_code = r'''<!DOCTYPE html>
                     </div>
                 </div>
 
-                <!-- Navigation -->
                 <nav class="flex lg:flex-col gap-1.5 overflow-x-auto pb-1 lg:pb-0 no-scrollbar">
                     <button onclick="switchTab('buy-key')" id="nav-buy-key" class="nav-item active whitespace-nowrap flex items-center justify-between px-3.5 py-3 rounded-xl font-semibold text-sm bg-gradient-to-r from-violet-600/25 to-cyan-500/15 text-white border border-violet-500/40 cursor-pointer">
                         <span class="flex items-center gap-3"><i class="fa-solid fa-wand-magic-sparkles text-violet-400 w-4 text-center"></i><span>Mua Mã Key</span></span>
@@ -215,7 +207,6 @@ html_code = r'''<!DOCTYPE html>
                     </button>
                 </nav>
 
-                <!-- Ô Link Web Ngoài -->
                 <div id="sidebar-links-box" class="pt-4 border-t border-slate-800/70 space-y-2.5">
                     <div class="flex items-center gap-2 px-1 text-[11px] font-extrabold uppercase tracking-widest text-slate-400">
                         <i class="fa-solid fa-globe text-cyan-400 text-xs"></i>
@@ -230,9 +221,7 @@ html_code = r'''<!DOCTYPE html>
             </div>
         </aside>
 
-        <!-- ==================== MAIN CONTENT ==================== -->
         <main class="flex-1 p-4 sm:p-6 lg:p-8 space-y-6">
-            <!-- 4 KPI Cards -->
             <section class="grid grid-cols-2 xl:grid-cols-4 gap-3.5 sm:gap-4">
                 <div class="bento-card rounded-2xl p-4 sm:p-5">
                     <div class="flex items-center justify-between">
@@ -266,7 +255,6 @@ html_code = r'''<!DOCTYPE html>
                 </div>
             </section>
 
-            <!-- VIEW 1: MUA KEY -->
             <div id="view-buy-key" class="view-panel active">
                 <div class="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
                     <div class="xl:col-span-7 bento-card rounded-3xl p-5 sm:p-7 space-y-6">
@@ -302,7 +290,6 @@ html_code = r'''<!DOCTYPE html>
                         </div>
                     </div>
 
-                    <!-- Receipt Checkout -->
                     <div class="xl:col-span-5 bento-card rounded-3xl p-5 sm:p-7 space-y-5 relative overflow-hidden">
                         <div class="flex items-center justify-between">
                             <span class="text-xs font-bold uppercase tracking-widest text-violet-400"><i class="fa-solid fa-file-invoice-dollar mr-1"></i> Tóm Tắt Đơn Hàng</span>
@@ -330,7 +317,6 @@ html_code = r'''<!DOCTYPE html>
                 </div>
             </div>
 
-            <!-- VIEW 2: KEY ĐÃ MUA -->
             <div id="view-my-keys" class="view-panel">
                 <div class="bento-card rounded-3xl p-5 sm:p-7 space-y-5">
                     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
@@ -356,7 +342,6 @@ html_code = r'''<!DOCTYPE html>
                 </div>
             </div>
 
-            <!-- VIEW 3: BIẾN ĐỘNG SỐ DƯ -->
             <div id="view-balance-history" class="view-panel">
                 <div class="bento-card rounded-3xl p-5 sm:p-7 space-y-5">
                     <h2 class="text-lg font-extrabold text-white">Nhật Ký Biến Động Số Dư</h2>
@@ -375,7 +360,6 @@ html_code = r'''<!DOCTYPE html>
                 </div>
             </div>
 
-            <!-- VIEW 4: TOP NẠP TUẦN -->
             <div id="view-leaderboard" class="view-panel">
                 <div class="bento-card rounded-3xl p-5 sm:p-8 space-y-6">
                     <div class="text-center space-y-3">
@@ -421,7 +405,6 @@ html_code = r'''<!DOCTYPE html>
                 </div>
             </div>
 
-            <!-- VIEW 5: QUẢN TRỊ HỆ THỐNG -->
             <div id="view-admin" class="view-panel">
                 <div class="bento-card border border-amber-500/30 rounded-3xl p-5 sm:p-7 space-y-5">
                     <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-4">
@@ -442,7 +425,6 @@ html_code = r'''<!DOCTYPE html>
                         <button data-tab="users" onclick="switchAdminTab('users')" class="admin-tab-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-800 text-slate-300 whitespace-nowrap cursor-pointer">5. Tài Khoản <span id="admin-users-badge" class="ml-1 px-1.5 py-0.5 rounded bg-cyan-500 text-slate-950 text-[10px]">0</span></button>
                     </div>
 
-                    <!-- Tab 1: Giá Bán -->
                     <div id="admin-tab-prices" class="space-y-3">
                         <div class="grid grid-cols-3 gap-2 px-2.5 text-[11px] font-bold text-slate-400 uppercase">
                             <span>Gói Thời Hạn</span>
@@ -453,7 +435,6 @@ html_code = r'''<!DOCTYPE html>
                         <button onclick="saveAdminPrices()" class="w-full py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs cursor-pointer">Lưu Bảng Giá</button>
                     </div>
 
-                    <!-- Tab 2: Duyệt Nạp -->
                     <div id="admin-tab-deposits" class="hidden space-y-3">
                         <div class="flex items-center justify-between">
                             <span class="text-xs text-slate-400">Đồng bộ trực tiếp từ Cloudflare Worker / Firebase</span>
@@ -462,7 +443,6 @@ html_code = r'''<!DOCTYPE html>
                         <div id="admin-deposits-list" class="space-y-2"></div>
                     </div>
 
-                    <!-- Tab 3: Kho Key Riêng (tách riêng từng CTV & Khách Lẻ) -->
                     <div id="admin-tab-vault" class="hidden space-y-3">
                         <div class="flex flex-wrap items-center justify-between gap-2">
                             <div id="adm-vault-pool-buttons" class="flex flex-wrap gap-1.5">
@@ -483,7 +463,6 @@ html_code = r'''<!DOCTYPE html>
                         <div id="admin-vault-list" class="max-h-72 overflow-y-auto space-y-1.5 pr-1"></div>
                     </div>
 
-                    <!-- Tab 4: Cài Đặt & QR -->
                     <div id="admin-tab-settings" class="hidden space-y-3">
                         <div><label class="text-xs text-slate-400">Tên thương hiệu</label><input id="setting-brand-name" class="w-full h-10 px-3 mt-1 rounded-xl bg-[#090d1a] border border-slate-700 text-sm text-white"></div>
                         <div><label class="text-xs text-slate-400">Tiền tố key Khách Lẻ</label><input id="setting-default-prefix" class="w-full h-10 px-3 mt-1 rounded-xl bg-[#090d1a] border border-slate-700 text-sm font-mono text-white"></div>
@@ -518,7 +497,6 @@ html_code = r'''<!DOCTYPE html>
                             </button>
                         </div>
 
-                        <!-- Chỉnh sửa Thông báo khi đăng nhập / đăng ký -->
                         <div class="pt-4 mt-2 border-t border-slate-800 space-y-3">
                             <span class="text-xs font-extrabold uppercase tracking-wider text-amber-300 flex items-center gap-1.5">
                                 <i class="fa-solid fa-bullhorn"></i> Thông Báo Khi Đăng Nhập / Đăng Ký
@@ -546,7 +524,6 @@ html_code = r'''<!DOCTYPE html>
                         </div>
                     </div>
 
-                    <!-- Tab 5: Quản Lý Tài Khoản Khách -->
                     <div id="admin-tab-users" class="hidden space-y-3">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                             <input type="text" id="admin-user-search" oninput="renderAdminUsers()" placeholder="Tìm tên tài khoản khách..." class="w-full sm:w-64 h-9 px-3 rounded-xl bg-[#090d1a] border border-slate-700 text-xs text-white focus:outline-none focus:border-cyan-400">
@@ -577,7 +554,6 @@ html_code = r'''<!DOCTYPE html>
         </main>
     </div>
 
-    <!-- ==================== MODAL NẠP TIỀN ==================== -->
     <div id="modal-deposit" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-md p-4">
         <div class="bento-card border border-violet-500/30 rounded-3xl max-w-md w-full p-5 sm:p-6 space-y-4 max-h-[92vh] overflow-y-auto">
             <div class="flex items-center justify-between border-b border-slate-800 pb-3">
@@ -619,7 +595,6 @@ html_code = r'''<!DOCTYPE html>
         </div>
     </div>
 
-    <!-- ==================== MODAL KẾT QUẢ MUA KEY ==================== -->
     <div id="modal-keys-created" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-md p-4">
         <div class="bento-card border border-emerald-500/40 rounded-3xl max-w-md w-full p-6 space-y-4">
             <h3 class="text-lg font-extrabold text-white text-center">Xuất Key Thành Công!</h3>
@@ -631,7 +606,6 @@ html_code = r'''<!DOCTYPE html>
         </div>
     </div>
 
-    <!-- ==================== MODAL ĐĂNG NHẬP / ĐĂNG KÝ ==================== -->
     <div id="modal-auth" class="fixed inset-0 z-[110] hidden items-center justify-center bg-black/90 backdrop-blur-md p-4">
         <div class="bento-card border border-violet-500/40 rounded-3xl max-w-sm w-full p-6 space-y-4">
             <div class="flex items-center justify-between border-b border-slate-800 pb-3">
@@ -674,7 +648,6 @@ html_code = r'''<!DOCTYPE html>
         </div>
     </div>
 
-    <!-- ==================== MODAL ĐỔI MẬT KHẨU ==================== -->
     <div id="modal-change-password" class="fixed inset-0 z-[110] hidden items-center justify-center bg-black/85 backdrop-blur-md p-4">
         <div class="bento-card border border-cyan-500/40 rounded-3xl max-w-sm w-full p-6 space-y-4">
             <div class="flex items-center justify-between border-b border-slate-800 pb-3">
@@ -699,7 +672,6 @@ html_code = r'''<!DOCTYPE html>
         </div>
     </div>
 
-    <!-- ==================== MODAL THÔNG BÁO ==================== -->
     <div id="modal-announcement" class="fixed inset-0 z-[105] hidden items-center justify-center bg-black/85 backdrop-blur-md p-4">
         <div class="bg-[#0d1220] border border-slate-700/80 rounded-3xl max-w-sm w-full overflow-hidden shadow-2xl">
             <div class="flex items-center justify-between px-5 py-4 border-b border-slate-800">
@@ -777,7 +749,6 @@ html_code = r'''<!DOCTYPE html>
         if (!Array.isArray(state.settings.externalLinks)) state.settings.externalLinks = DEFAULT_EXTERNAL_LINKS.map(item => ({ ...item }));
         if (!state.settings.announcement || typeof state.settings.announcement !== 'object') state.settings.announcement = { ...DEFAULT_ANNOUNCEMENT };
 
-        // ==================== HELPERS ====================
         function getAdminHeaders(includeJson = false) {
             const headers = {};
             if (includeJson) headers['Content-Type'] = 'application/json';
@@ -796,15 +767,7 @@ html_code = r'''<!DOCTYPE html>
             return headers;
         }
 
-        function formatVND(n) {
-            return Number(n || 0).toLocaleString('vi-VN') + ' đ';
-        }
-
-        function getTimeStr() {
-            const d = new Date();
-            const p = (x) => String(x).padStart(2, '0');
-            return `${p(d.getDate())}/${p(d.getMonth() + 1)}/${d.getFullYear()} ${p(d.getHours())}:${p(d.getMinutes())}`;
-        }
+        function formatVND(n) { return Number(n || 0).toLocaleString('vi-VN') + ' đ'; }
 
         function escapeHtml(str) {
             return String(str || '').replace(/[&<>"']/g, (ch) => ({
@@ -812,9 +775,7 @@ html_code = r'''<!DOCTYPE html>
             })[ch]);
         }
 
-        function isCurrentUserAdmin() {
-            return Boolean(state.currentUser === DEFAULT_ADMIN_USER && state.isAdminSession);
-        }
+        function isCurrentUserAdmin() { return Boolean(state.currentUser === DEFAULT_ADMIN_USER && state.isAdminSession); }
 
         function getCurrentUserObj() {
             if (!state.currentUser) return null;
@@ -831,9 +792,7 @@ html_code = r'''<!DOCTYPE html>
 
         function ensureUserPurchasedKeys(userObj) {
             if (!userObj) return { retail: [], ctv: [] };
-            if (!userObj.purchasedKeys || typeof userObj.purchasedKeys !== 'object') {
-                userObj.purchasedKeys = { retail: [], ctv: [] };
-            }
+            if (!userObj.purchasedKeys || typeof userObj.purchasedKeys !== 'object') userObj.purchasedKeys = { retail: [], ctv: [] };
             if (!Array.isArray(userObj.purchasedKeys.retail)) userObj.purchasedKeys.retail = [];
             if (!Array.isArray(userObj.purchasedKeys.ctv)) userObj.purchasedKeys.ctv = [];
             return userObj.purchasedKeys;
@@ -877,16 +836,9 @@ html_code = r'''<!DOCTYPE html>
             let obj = state.users.find(u => u.username === safeU);
             if (!obj) {
                 obj = {
-                    username: safeU,
-                    password: '',
-                    role: 'retail',
-                    balance: 0,
-                    totalDeposited: 0,
-                    totalSpent: 0,
-                    keysPurchased: 0,
-                    history: [],
-                    purchasedKeys: { retail: [], ctv: [] },
-                    createdAt: ''
+                    username: safeU, password: '', role: 'retail',
+                    balance: 0, totalDeposited: 0, totalSpent: 0, keysPurchased: 0,
+                    history: [], purchasedKeys: { retail: [], ctv: [] }, createdAt: ''
                 };
                 state.users.push(obj);
             }
@@ -918,7 +870,6 @@ html_code = r'''<!DOCTYPE html>
             return 0;
         }
 
-        // ==================== ĐỒNG BỘ 100% TỪ FIREBASE QUA WORKER ====================
         async function loadBootstrapFromServer() {
             try {
                 const res = await fetch(`${WORKER_API_URL}/api/public/bootstrap`, { cache: 'no-store' });
@@ -948,9 +899,7 @@ html_code = r'''<!DOCTYPE html>
                 recalculateTotal();
                 renderLeaderboard();
                 return true;
-            } catch (e) {
-                return false;
-            }
+            } catch (e) { return false; }
         }
 
         async function loadLeaderboardFromServer() {
@@ -967,9 +916,7 @@ html_code = r'''<!DOCTYPE html>
                             lastWeekTotals: data.weeklyLeaderboard.lastWeekTotals || {}
                         };
                     }
-                    if (Array.isArray(data.users)) {
-                        data.users.forEach(mergeServerUser);
-                    }
+                    if (Array.isArray(data.users)) data.users.forEach(mergeServerUser);
                     renderLeaderboard();
                     return true;
                 }
@@ -981,7 +928,6 @@ html_code = r'''<!DOCTYPE html>
             if (!state.currentUser || isCurrentUserAdmin()) return false;
             try {
                 const res = await fetch(`${WORKER_API_URL}/api/user/profile`, { headers: getUserHeaders(), cache: 'no-store' });
-                if (res.status === 401) return false;
                 if (!res.ok) return false;
                 const data = await res.json();
                 if (data && data.ok && data.user) {
@@ -1010,12 +956,8 @@ html_code = r'''<!DOCTYPE html>
             const ann = state.settings.announcement || DEFAULT_ANNOUNCEMENT;
             const titleEl = document.querySelector('#modal-announcement h3');
             const bodyEl = document.getElementById('announcement-modal-body');
-            if (titleEl) {
-                titleEl.innerHTML = `<i class="fa-solid fa-bullhorn text-rose-400"></i> ${escapeHtml(ann.title || 'Thông báo')}`;
-            }
-            if (bodyEl) {
-                bodyEl.innerHTML = formatAnnouncementHtml(ann.content || '');
-            }
+            if (titleEl) titleEl.innerHTML = `<i class="fa-solid fa-bullhorn text-rose-400"></i> ${escapeHtml(ann.title || 'Thông báo')}`;
+            if (bodyEl) bodyEl.innerHTML = formatAnnouncementHtml(ann.content || '');
         }
 
         function showAnnouncementIfEnabled() {
@@ -1029,23 +971,17 @@ html_code = r'''<!DOCTYPE html>
             const title = (document.getElementById('setting-ann-title')?.value || '').trim() || 'Thông báo';
             const content = (document.getElementById('setting-ann-content')?.value || '').trim();
             const enabled = Boolean(document.getElementById('setting-ann-enabled')?.checked);
-
             state.settings.announcement = { enabled, title, content };
-            saveAll();
-            renderAnnouncementModal();
-
+            saveAll(); renderAnnouncementModal();
             try {
                 const res = await fetch(`${WORKER_API_URL}/api/admin/announcement`, {
-                    method: 'POST',
-                    headers: getAdminHeaders(true),
+                    method: 'POST', headers: getAdminHeaders(true),
                     body: JSON.stringify({ enabled, title, content })
                 });
                 if (res.status === 401) return showToast('Phiên Admin hết hạn!', 'error');
                 if (!res.ok) return showToast('Không thể lưu thông báo lên server!', 'error');
                 showToast('Đã lưu & đồng bộ thông báo lên toàn hệ thống!');
-            } catch (e) {
-                showToast('Lỗi kết nối Worker khi lưu thông báo!', 'error');
-            }
+            } catch (e) { showToast('Lỗi kết nối Worker khi lưu thông báo!', 'error'); }
         }
 
         async function syncAllFromServer(showNotify = false) {
@@ -1056,22 +992,18 @@ html_code = r'''<!DOCTYPE html>
                 isCurrentUserAdmin() ? loadAdminDeposits() : Promise.resolve(false),
                 isCurrentUserAdmin() ? loadAdminVaults() : Promise.resolve(false)
             ]);
-            updateStats();
-            renderLeaderboard();
-            renderHistoryTable();
+            updateStats(); renderLeaderboard(); renderHistoryTable();
             if (showNotify) {
                 const anyOk = results.some(r => r.status === 'fulfilled' && r.value === true);
                 showToast(anyOk ? 'Đã đồng bộ dữ liệu mới nhất từ Firebase!' : 'Không kết nối được Worker API.', anyOk ? 'success' : 'error');
             }
         }
 
-        // ==================== LEADERBOARD ====================
         function getCurrentWeekKey(now = new Date()) {
             const vn = new Date(now.getTime() + 7 * 3600 * 1000);
             const d = new Date(Date.UTC(vn.getUTCFullYear(), vn.getUTCMonth(), vn.getUTCDate()));
             const day = d.getUTCDay();
-            const diffToMonday = day === 0 ? -6 : 1 - day;
-            d.setUTCDate(d.getUTCDate() + diffToMonday);
+            d.setUTCDate(d.getUTCDate() + (day === 0 ? -6 : 1 - day));
             const p = (x) => String(x).padStart(2, '0');
             return `${d.getUTCFullYear()}-${p(d.getUTCMonth() + 1)}-${p(d.getUTCDate())}`;
         }
@@ -1080,10 +1012,8 @@ html_code = r'''<!DOCTYPE html>
             const vn = new Date(now.getTime() + 7 * 3600 * 1000);
             const start = new Date(Date.UTC(vn.getUTCFullYear(), vn.getUTCMonth(), vn.getUTCDate()));
             const day = start.getUTCDay();
-            const diffToMonday = day === 0 ? -6 : 1 - day;
-            start.setUTCDate(start.getUTCDate() + diffToMonday);
-            const end = new Date(start);
-            end.setUTCDate(start.getUTCDate() + 6);
+            start.setUTCDate(start.getUTCDate() + (day === 0 ? -6 : 1 - day));
+            const end = new Date(start); end.setUTCDate(start.getUTCDate() + 6);
             const p = (x) => String(x).padStart(2, '0');
             return `${p(start.getUTCDate())}/${p(start.getUTCMonth() + 1)} – ${p(end.getUTCDate())}/${p(end.getUTCMonth() + 1)}`;
         }
@@ -1120,31 +1050,17 @@ html_code = r'''<!DOCTYPE html>
             state.leaderboardRole = role === 'retail' ? 'retail' : 'ctv';
             const ctvBtn = document.getElementById('lb-role-ctv');
             const retBtn = document.getElementById('lb-role-retail');
-            if (ctvBtn) {
-                ctvBtn.className = state.leaderboardRole === 'ctv'
-                    ? 'px-4 py-2 rounded-xl text-xs font-extrabold bg-gradient-to-r from-amber-400 to-emerald-400 text-slate-950 shadow transition-all cursor-pointer flex items-center gap-1.5'
-                    : 'px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:text-white transition-all cursor-pointer flex items-center gap-1.5';
-            }
-            if (retBtn) {
-                retBtn.className = state.leaderboardRole === 'retail'
-                    ? 'px-4 py-2 rounded-xl text-xs font-extrabold bg-gradient-to-r from-cyan-400 to-violet-400 text-slate-950 shadow transition-all cursor-pointer flex items-center gap-1.5'
-                    : 'px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:text-white transition-all cursor-pointer flex items-center gap-1.5';
-            }
+            if (ctvBtn) ctvBtn.className = state.leaderboardRole === 'ctv' ? 'px-4 py-2 rounded-xl text-xs font-extrabold bg-gradient-to-r from-amber-400 to-emerald-400 text-slate-950 shadow transition-all cursor-pointer flex items-center gap-1.5' : 'px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:text-white transition-all cursor-pointer flex items-center gap-1.5';
+            if (retBtn) retBtn.className = state.leaderboardRole === 'retail' ? 'px-4 py-2 rounded-xl text-xs font-extrabold bg-gradient-to-r from-cyan-400 to-violet-400 text-slate-950 shadow transition-all cursor-pointer flex items-center gap-1.5' : 'px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:text-white transition-all cursor-pointer flex items-center gap-1.5';
             renderLeaderboard();
         }
 
         function switchLeaderboardTab(tab) {
             state.leaderboardTab = ['this-week', 'last-week', 'all-time'].includes(tab) ? tab : 'this-week';
-            const tabs = {
-                'this-week': document.getElementById('lb-tab-this-week'),
-                'last-week': document.getElementById('lb-tab-last-week'),
-                'all-time': document.getElementById('lb-tab-all-time')
-            };
+            const tabs = { 'this-week': document.getElementById('lb-tab-this-week'), 'last-week': document.getElementById('lb-tab-last-week'), 'all-time': document.getElementById('lb-tab-all-time') };
             Object.entries(tabs).forEach(([key, el]) => {
                 if (!el) return;
-                el.className = key === state.leaderboardTab
-                    ? 'px-3.5 py-1.5 rounded-xl text-[11px] font-bold bg-amber-400/20 border border-amber-400/50 text-amber-300 transition-all cursor-pointer'
-                    : 'px-3.5 py-1.5 rounded-xl text-[11px] font-bold bg-[#090d1a] border border-slate-800 text-slate-400 hover:text-white transition-all cursor-pointer';
+                el.className = key === state.leaderboardTab ? 'px-3.5 py-1.5 rounded-xl text-[11px] font-bold bg-amber-400/20 border border-amber-400/50 text-amber-300 transition-all cursor-pointer' : 'px-3.5 py-1.5 rounded-xl text-[11px] font-bold bg-[#090d1a] border border-slate-800 text-slate-400 hover:text-white transition-all cursor-pointer';
             });
             renderLeaderboard();
         }
@@ -1152,63 +1068,28 @@ html_code = r'''<!DOCTYPE html>
         function renderLeaderboard() {
             const activeTab = state.leaderboardTab || 'this-week';
             const activeRole = state.leaderboardRole === 'retail' ? 'retail' : 'ctv';
-
             const titleEl = document.getElementById('leaderboard-main-title');
             const infoEl = document.getElementById('leaderboard-reset-info');
             const colAmtEl = document.getElementById('lb-col-amount-header');
-            if (titleEl) {
-                titleEl.textContent = activeTab === 'this-week'
-                    ? 'Top Thành Viên Nạp Tiền Tuần Này'
-                    : activeTab === 'last-week'
-                        ? 'Top Thành Viên Nạp Tiền Tuần Trước'
-                        : 'Top Thành Viên Nạp Tất Cả Thời Gian';
-            }
-            if (infoEl) {
-                if (activeTab === 'this-week') infoEl.textContent = `Tuần hiện tại: ${getCurrentWeekRangeLabel()} • Tự động reset 00:00 Thứ 2 hàng tuần`;
-                else if (activeTab === 'last-week') infoEl.textContent = state.weeklyLeaderboard?.lastWeekKey ? `Kết quả tuần trước (tuần ${state.weeklyLeaderboard.lastWeekKey})` : 'Chưa có dữ liệu của tuần trước';
-                else infoEl.textContent = 'Tổng nạp cộng dồn tất cả thời gian (không reset)';
-            }
+            if (titleEl) titleEl.textContent = activeTab === 'this-week' ? 'Top Thành Viên Nạp Tiền Tuần Này' : activeTab === 'last-week' ? 'Top Thành Viên Nạp Tiền Tuần Trước' : 'Top Thành Viên Nạp Tất Cả Thời Gian';
+            if (infoEl) infoEl.textContent = activeTab === 'this-week' ? `Tuần hiện tại: ${getCurrentWeekRangeLabel()} • Tự động reset 00:00 Thứ 2 hàng tuần` : activeTab === 'last-week' ? (state.weeklyLeaderboard?.lastWeekKey ? `Kết quả tuần trước (tuần ${state.weeklyLeaderboard.lastWeekKey})` : 'Chưa có dữ liệu của tuần trước') : 'Tổng nạp cộng dồn tất cả thời gian (không reset)';
             if (colAmtEl) colAmtEl.textContent = activeTab === 'all-time' ? 'Tổng Nạp' : 'Tổng Nạp Tuần';
 
-            // STRICT separation: this-week ONLY reads weeklyLeaderboard.totals, never falls back to all-time
             let totals = {};
-            if (activeTab === 'this-week') {
-                totals = { ...(state.weeklyLeaderboard?.totals || {}) };
-            } else if (activeTab === 'last-week') {
-                totals = { ...(state.weeklyLeaderboard?.lastWeekTotals || {}) };
-            } else {
-                state.users
-                    .filter(u => u && u.username !== DEFAULT_ADMIN_USER && u.role !== 'admin')
-                    .forEach(u => {
-                        const amt = Number(u.totalDeposited) || 0;
-                        if (amt > 0) totals[u.username] = amt;
-                    });
-            }
+            if (activeTab === 'this-week') totals = { ...(state.weeklyLeaderboard?.totals || {}) };
+            else if (activeTab === 'last-week') totals = { ...(state.weeklyLeaderboard?.lastWeekTotals || {}) };
+            else state.users.filter(u => u && u.username !== DEFAULT_ADMIN_USER && u.role !== 'admin').forEach(u => { const amt = Number(u.totalDeposited) || 0; if (amt > 0) totals[u.username] = amt; });
 
-            const userMap = new Map(
-                state.users
-                    .filter(u => u && u.username !== DEFAULT_ADMIN_USER && u.role !== 'admin')
-                    .map(u => [u.username, u])
-            );
-
+            const userMap = new Map(state.users.filter(u => u && u.username !== DEFAULT_ADMIN_USER && u.role !== 'admin').map(u => [u.username, u]));
             const names = new Set([...Array.from(userMap.keys()), ...Object.keys(totals)]);
-            const ranked = Array.from(names)
-                .map(username => {
-                    const u = userMap.get(username);
-                    const role = (u && u.role === 'ctv') ? 'ctv' : 'retail';
-                    return {
-                        username,
-                        role,
-                        amount: Number(totals[username]) || 0,
-                        keys: Number(u?.keysPurchased) || 0
-                    };
-                })
-                .filter(row => row.role === activeRole && row.amount > 0)
-                .sort((a, b) => (b.amount - a.amount) || (b.keys - a.keys));
+            const ranked = Array.from(names).map(username => {
+                const u = userMap.get(username);
+                const role = (u && u.role === 'ctv') ? 'ctv' : 'retail';
+                return { username, role, amount: Number(totals[username]) || 0, keys: Number(u?.keysPurchased) || 0 };
+            }).filter(row => row.role === activeRole && row.amount > 0).sort((a, b) => (b.amount - a.amount) || (b.keys - a.keys));
 
             const podiumEl = document.getElementById('leaderboard-podium');
             if (podiumEl) podiumEl.innerHTML = buildLeaderboardPodiumHtml(ranked);
-
             const tbody = document.getElementById('leaderboard-table-body');
             if (!tbody) return;
             if (!ranked.length) {
@@ -1218,46 +1099,27 @@ html_code = r'''<!DOCTYPE html>
             tbody.innerHTML = ranked.map((row, idx) => {
                 const rank = idx + 1;
                 const rankCls = rank === 1 ? 'text-amber-400' : rank === 2 ? 'text-cyan-400' : rank === 3 ? 'text-violet-400' : 'text-slate-400';
-                const badgeHtml = row.role === 'ctv'
-                    ? '<span class="px-2.5 py-1 rounded-full bg-amber-500/15 border border-amber-500/40 text-amber-300 text-[10px] font-extrabold uppercase">Cộng Tác Viên</span>'
-                    : '<span class="px-2.5 py-1 rounded-full bg-cyan-500/15 border border-cyan-500/30 text-cyan-300 text-[10px] font-extrabold uppercase">Khách Lẻ</span>';
-                return `<tr>
-                    <td class="py-3.5 px-4 font-mono font-extrabold ${rankCls}">#${rank}</td>
-                    <td class="py-3.5 px-4 font-bold text-white">${escapeHtml(row.username)}</td>
-                    <td class="py-3.5 px-4 text-center">${badgeHtml}</td>
-                    <td class="py-3.5 px-4 text-right font-mono text-slate-300">${row.keys}</td>
-                    <td class="py-3.5 px-4 text-right font-mono font-bold text-emerald-400">${formatVND(row.amount)}</td>
-                </tr>`;
+                const badgeHtml = row.role === 'ctv' ? '<span class="px-2.5 py-1 rounded-full bg-amber-500/15 border border-amber-500/40 text-amber-300 text-[10px] font-extrabold uppercase">Cộng Tác Viên</span>' : '<span class="px-2.5 py-1 rounded-full bg-cyan-500/15 border border-cyan-500/30 text-cyan-300 text-[10px] font-extrabold uppercase">Khách Lẻ</span>';
+                return `<tr><td class="py-3.5 px-4 font-mono font-extrabold ${rankCls}">#${rank}</td><td class="py-3.5 px-4 font-bold text-white">${escapeHtml(row.username)}</td><td class="py-3.5 px-4 text-center">${badgeHtml}</td><td class="py-3.5 px-4 text-right font-mono text-slate-300">${row.keys}</td><td class="py-3.5 px-4 text-right font-mono font-bold text-emerald-400">${formatVND(row.amount)}</td></tr>`;
             }).join('');
         }
 
-        // ==================== BRAND & LINKS ====================
         function applyBrand() {
             const name = (state.settings && state.settings.brandName) ? state.settings.brandName : 'LE DO UYN';
             const prefix = (state.settings && state.settings.defaultPrefix) ? state.settings.defaultPrefix : 'ledouyn';
-            const headerEl = document.getElementById('brand-name-header');
-            const footerEl = document.getElementById('brand-name-footer');
-            const logoCharEl = document.getElementById('brand-logo-char');
-            const prefixEl = document.getElementById('input-prefix');
-            if (headerEl) headerEl.textContent = name;
-            if (footerEl) footerEl.textContent = name;
-            if (logoCharEl) logoCharEl.textContent = name.charAt(0).toUpperCase() || 'L';
-            if (prefixEl) prefixEl.value = prefix;
+            document.getElementById('brand-name-header').textContent = name;
+            document.getElementById('brand-name-footer').textContent = name;
+            document.getElementById('brand-logo-char').textContent = name.charAt(0).toUpperCase() || 'L';
+            document.getElementById('input-prefix').value = prefix;
             document.title = `${name} — Cổng Đại Lý & Cấp Phát Key Tự Động`;
-            updateQrPreview();
-            renderExternalLinks();
-            updateAuthUI();
+            updateQrPreview(); renderExternalLinks(); updateAuthUI();
         }
 
         function normalizeExternalUrl(rawUrl) {
             let clean = String(rawUrl || '').trim();
             if (!clean) return '';
             if (!/^https?:\/\//i.test(clean)) clean = 'https://' + clean;
-            try {
-                const parsed = new URL(clean);
-                if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') return '';
-                return parsed.href;
-            } catch (e) { return ''; }
+            try { const p = new URL(clean); return (p.protocol === 'http:' || p.protocol === 'https:') ? p.href : ''; } catch (e) { return ''; }
         }
 
         function renderExternalLinks() {
@@ -1265,9 +1127,8 @@ html_code = r'''<!DOCTYPE html>
             const titleEl = document.getElementById('sidebar-links-title');
             const listEl = document.getElementById('sidebar-links-list');
             if (!box || !titleEl || !listEl) return;
-            titleEl.textContent = (state.settings && state.settings.linksTitle) ? state.settings.linksTitle : DEFAULT_LINKS_TITLE;
-            const rawLinks = Array.isArray(state.settings?.externalLinks) ? state.settings.externalLinks : [];
-            const validLinks = rawLinks.map(item => {
+            titleEl.textContent = state.settings?.linksTitle || DEFAULT_LINKS_TITLE;
+            const validLinks = (Array.isArray(state.settings?.externalLinks) ? state.settings.externalLinks : []).map(item => {
                 const safeUrl = normalizeExternalUrl(item?.url);
                 if (!safeUrl) return null;
                 let label = String(item?.label || '').trim();
@@ -1277,112 +1138,59 @@ html_code = r'''<!DOCTYPE html>
             box.classList.toggle('hidden', validLinks.length === 0);
             listEl.innerHTML = validLinks.map(item => {
                 const cls = LINK_COLOR_CLASSES[item.color] || LINK_COLOR_CLASSES.cyan;
-                return `<a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between gap-2.5 bg-[#090d1a] hover:bg-[#111629] border border-slate-800 ${cls.border} rounded-2xl px-3.5 py-2.5 transition-all">
-                    <span class="flex items-center gap-2.5 min-w-0">
-                        <i class="fa-solid fa-up-right-from-square ${cls.icon} text-sm shrink-0"></i>
-                        <span class="font-extrabold text-white text-sm truncate">${escapeHtml(item.label)}</span>
-                    </span>
-                    <span class="text-[11px] font-semibold text-slate-400 group-hover:text-cyan-300 shrink-0">Mở</span>
-                </a>`;
+                return `<a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between gap-2.5 bg-[#090d1a] hover:bg-[#111629] border border-slate-800 ${cls.border} rounded-2xl px-3.5 py-2.5 transition-all"><span class="flex items-center gap-2.5 min-w-0"><i class="fa-solid fa-up-right-from-square ${cls.icon} text-sm shrink-0"></i><span class="font-extrabold text-white text-sm truncate">${escapeHtml(item.label)}</span></span><span class="text-[11px] font-semibold text-slate-400 group-hover:text-cyan-300 shrink-0">Mở</span></a>`;
             }).join('');
         }
 
-        // ==================== NAVIGATION ====================
         function switchTab(tab) {
-            if (tab === 'admin' && !isCurrentUserAdmin()) {
-                return showToast('Chỉ tài khoản Admin mới có quyền truy cập!', 'error');
-            }
+            if (tab === 'admin' && !isCurrentUserAdmin()) return showToast('Chỉ tài khoản Admin mới có quyền truy cập!', 'error');
             ['buy-key', 'my-keys', 'balance-history', 'leaderboard', 'admin'].forEach(t => {
-                const panel = document.getElementById(`view-${t}`);
-                if (panel) panel.classList.toggle('active', t === tab);
+                document.getElementById(`view-${t}`)?.classList.toggle('active', t === tab);
                 const nav = document.getElementById(`nav-${t}`);
                 if (!nav) return;
-                if (t === 'admin') {
-                    const hiddenCls = !isCurrentUserAdmin() ? 'hidden ' : '';
-                    nav.className = hiddenCls + (t === tab
-                        ? 'nav-item active whitespace-nowrap flex items-center justify-between px-3.5 py-3 rounded-xl font-bold text-sm bg-gradient-to-r from-amber-500/25 to-violet-500/20 text-amber-200 border border-amber-400/60 cursor-pointer'
-                        : 'nav-item whitespace-nowrap flex items-center justify-between px-3.5 py-3 rounded-xl font-bold text-sm text-amber-300 bg-amber-500/10 hover:bg-amber-500/20 border border-amber-500/35 transition-all cursor-pointer');
-                } else {
-                    nav.className = t === tab
-                        ? 'nav-item active whitespace-nowrap flex items-center justify-between px-3.5 py-3 rounded-xl font-semibold text-sm bg-gradient-to-r from-violet-600/25 to-cyan-500/15 text-white border border-violet-500/40 cursor-pointer'
-                        : 'nav-item whitespace-nowrap flex items-center justify-between px-3.5 py-3 rounded-xl font-semibold text-sm text-slate-400 hover:text-white hover:bg-slate-800/50 border border-transparent cursor-pointer';
-                }
+                if (t === 'admin') nav.className = (!isCurrentUserAdmin() ? 'hidden ' : '') + (t === tab ? 'nav-item active whitespace-nowrap flex items-center justify-between px-3.5 py-3 rounded-xl font-bold text-sm bg-gradient-to-r from-amber-500/25 to-violet-500/20 text-amber-200 border border-amber-400/60 cursor-pointer' : 'nav-item whitespace-nowrap flex items-center justify-between px-3.5 py-3 rounded-xl font-bold text-sm text-amber-300 bg-amber-500/10 hover:bg-amber-500/20 border border-amber-500/35 transition-all cursor-pointer');
+                else nav.className = t === tab ? 'nav-item active whitespace-nowrap flex items-center justify-between px-3.5 py-3 rounded-xl font-semibold text-sm bg-gradient-to-r from-violet-600/25 to-cyan-500/15 text-white border border-violet-500/40 cursor-pointer' : 'nav-item whitespace-nowrap flex items-center justify-between px-3.5 py-3 rounded-xl font-semibold text-sm text-slate-400 hover:text-white hover:bg-slate-800/50 border border-transparent cursor-pointer';
             });
             if (tab === 'my-keys') renderKeysTable();
             if (tab === 'balance-history') renderHistoryTable();
-            if (tab === 'leaderboard') {
-                renderLeaderboard();
-                loadLeaderboardFromServer();
-            }
-            if (tab === 'admin') {
-                renderAdminPrices();
-                loadAdminSettings();
-                loadAdminDeposits();
-                loadAdminVaults();
-                loadAdminUsers();
-            }
+            if (tab === 'leaderboard') { renderLeaderboard(); loadLeaderboardFromServer(); }
+            if (tab === 'admin') { renderAdminPrices(); loadAdminSettings(); loadAdminDeposits(); loadAdminVaults(); loadAdminUsers(); }
         }
 
-        function handleQrImageError(img) {
-            img.classList.add('hidden');
-            const fb = document.getElementById('vietqr-fallback');
-            if (fb) { fb.classList.remove('hidden'); fb.classList.add('flex'); }
-        }
-
+        function handleQrImageError(img) { img.classList.add('hidden'); const fb = document.getElementById('vietqr-fallback'); if (fb) { fb.classList.remove('hidden'); fb.classList.add('flex'); } }
         function updateQrPreview() {
-            const img = document.getElementById('vietqr-img');
-            const fb = document.getElementById('vietqr-fallback');
+            const img = document.getElementById('vietqr-img'); const fb = document.getElementById('vietqr-fallback');
             if (!img) return;
-            const qrSrc = (state.settings && state.settings.qrUrl) ? state.settings.qrUrl.trim() : DEFAULT_QR;
             if (fb) { fb.classList.add('hidden'); fb.classList.remove('flex'); }
-            img.classList.remove('hidden');
-            img.src = qrSrc || DEFAULT_QR;
+            img.classList.remove('hidden'); img.src = (state.settings?.qrUrl || DEFAULT_QR).trim() || DEFAULT_QR;
         }
 
-        // ==================== AUTH ====================
         function updateAuthUI() {
-            const u = state.currentUser;
-            const isAdmin = isCurrentUserAdmin();
-            const userObj = getCurrentUserObj();
+            const u = state.currentUser, isAdmin = isCurrentUserAdmin(), userObj = getCurrentUserObj();
             const isCTVUser = Boolean(isAdmin || (userObj && userObj.role === 'ctv'));
-            const guestBox = document.getElementById('auth-guest-actions');
-            const userBox = document.getElementById('auth-user-actions');
-            const nameEl = document.getElementById('wallet-username');
-            const avatarEl = document.getElementById('wallet-avatar');
-            const noteEl = document.getElementById('transfer-note');
-            const lockIcon = document.getElementById('role-btn-ctv-lock');
-            const navAdmin = document.getElementById('nav-admin');
             const b = (state.settings.brandName || 'LE DO UYN').replace(/\s+/g, '');
-
-            if (navAdmin) navAdmin.classList.toggle('hidden', !isAdmin);
-            if (lockIcon) lockIcon.classList.toggle('hidden', isCTVUser);
-
+            document.getElementById('nav-admin')?.classList.toggle('hidden', !isAdmin);
+            document.getElementById('role-btn-ctv-lock')?.classList.toggle('hidden', isCTVUser);
             if (u) {
-                guestBox.classList.add('hidden');
-                userBox.classList.remove('hidden');
-                nameEl.textContent = u;
-                if (isAdmin) {
-                    avatarEl.innerHTML = '<i class="fa-solid fa-crown text-amber-300 text-sm"></i>';
-                    avatarEl.className = 'w-9 h-9 rounded-xl bg-amber-500/20 border border-amber-400/50 flex items-center justify-center font-extrabold text-sm';
-                } else {
-                    avatarEl.textContent = u.charAt(0).toUpperCase();
-                    avatarEl.className = 'w-9 h-9 rounded-xl bg-white/15 border border-white/20 flex items-center justify-center font-extrabold text-sm';
-                }
-                if (noteEl) noteEl.textContent = `${b} ${u.toUpperCase()}`;
+                document.getElementById('auth-guest-actions').classList.add('hidden');
+                document.getElementById('auth-user-actions').classList.remove('hidden');
+                document.getElementById('wallet-username').textContent = u;
+                const avatarEl = document.getElementById('wallet-avatar');
+                if (isAdmin) { avatarEl.innerHTML = '<i class="fa-solid fa-crown text-amber-300 text-sm"></i>'; avatarEl.className = 'w-9 h-9 rounded-xl bg-amber-500/20 border border-amber-400/50 flex items-center justify-center font-extrabold text-sm'; }
+                else { avatarEl.textContent = u.charAt(0).toUpperCase(); avatarEl.className = 'w-9 h-9 rounded-xl bg-white/15 border border-white/20 flex items-center justify-center font-extrabold text-sm'; }
+                document.getElementById('transfer-note').textContent = `${b} ${u.toUpperCase()}`;
                 document.getElementById('auth-close-btn')?.classList.remove('hidden');
             } else {
-                guestBox.classList.remove('hidden');
-                userBox.classList.add('hidden');
-                nameEl.textContent = 'Chưa đăng nhập';
-                avatarEl.textContent = '?';
-                avatarEl.className = 'w-9 h-9 rounded-xl bg-white/15 border border-white/20 flex items-center justify-center font-extrabold text-sm';
-                if (noteEl) noteEl.textContent = `${b} USER`;
+                document.getElementById('auth-guest-actions').classList.remove('hidden');
+                document.getElementById('auth-user-actions').classList.add('hidden');
+                document.getElementById('wallet-username').textContent = 'Chưa đăng nhập';
+                document.getElementById('wallet-avatar').textContent = '?';
+                document.getElementById('transfer-note').textContent = `${b} USER`;
                 document.getElementById('auth-close-btn')?.classList.add('hidden');
             }
         }
 
         function openAuthModal(tab = 'login') { switchAuthTab(tab); openModal('modal-auth'); }
-
         function switchAuthTab(tab) {
             const isLogin = tab === 'login';
             document.getElementById('auth-modal-title').textContent = isLogin ? 'Đăng Nhập Tài Khoản' : 'Đăng Ký Tài Khoản Mới';
@@ -1397,228 +1205,114 @@ html_code = r'''<!DOCTYPE html>
             const username = rawUser.replace(/[^a-z0-9_]/g, '');
             const password = document.getElementById('reg-password').value;
             const confirm = document.getElementById('reg-confirm').value;
-
-            if (!username || username.length < 3) return showToast('Tên đăng nhập tối thiểu 3 ký tự (chữ, số hoặc dấu _)!', 'error');
+            if (!username || username.length < 3) return showToast('Tên đăng nhập tối thiểu 3 ký tự!', 'error');
             if (rawUser !== username) return showToast('Tên đăng nhập không được chứa dấu hoặc ký tự đặc biệt!', 'error');
             if (!password || password.length < 4) return showToast('Mật khẩu tối thiểu 4 ký tự!', 'error');
             if (password !== confirm) return showToast('Xác nhận mật khẩu không khớp!', 'error');
             if (username === DEFAULT_ADMIN_USER) return showToast("Tên tài khoản 'admin' dành riêng cho Quản trị viên!", 'error');
-
             try {
-                const res = await fetch(`${WORKER_API_URL}/api/user/register`, {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ username, password })
-                });
+                const res = await fetch(`${WORKER_API_URL}/api/user/register`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ username, password }) });
                 const data = await res.json().catch(() => ({}));
                 if (!res.ok || !data.ok) return showToast(data.error || 'Không thể đăng ký!', 'error');
-
                 if (data.token) localStorage.setItem('ldu_user_token', data.token);
-                localStorage.removeItem('ldu_admin_token');
-                state.isAdminSession = false;
-                state.currentUser = username;
-                mergeServerUser(data.user);
-                saveAll();
-                updateAuthUI();
-                switchRole('retail', true);
-                updateStats();
-                renderHistoryTable();
-
-                document.getElementById('reg-username').value = '';
-                document.getElementById('reg-password').value = '';
-                document.getElementById('reg-confirm').value = '';
-                closeModal('modal-auth');
-                showToast(`Đăng ký thành công! Xin chào ${username}`);
-                showAnnouncementIfEnabled();
-            } catch (e) {
-                showToast('Lỗi kết nối máy chủ khi đăng ký!', 'error');
-            }
+                localStorage.removeItem('ldu_admin_token'); state.isAdminSession = false; state.currentUser = username;
+                mergeServerUser(data.user); saveAll(); updateAuthUI(); switchRole('retail', true); updateStats(); renderHistoryTable();
+                closeModal('modal-auth'); showToast(`Đăng ký thành công! Xin chào ${username}`); showAnnouncementIfEnabled();
+            } catch (e) { showToast('Lỗi kết nối máy chủ khi đăng ký!', 'error'); }
         }
 
         function finalizeAdminLogin(modeLabel) {
-            state.currentUser = DEFAULT_ADMIN_USER;
-            state.isAdminSession = true;
-            const badge = document.getElementById('admin-session-badge');
-            if (badge) badge.textContent = modeLabel;
-            saveAll();
-            updateAuthUI();
-            switchRole('retail', true);
-            updateStats();
-            renderHistoryTable();
-            document.getElementById('login-password').value = '';
-            closeModal('modal-auth');
-            switchTab('admin');
+            state.currentUser = DEFAULT_ADMIN_USER; state.isAdminSession = true;
+            document.getElementById('admin-session-badge').textContent = modeLabel;
+            saveAll(); updateAuthUI(); switchRole('retail', true); updateStats(); renderHistoryTable();
+            document.getElementById('login-password').value = ''; closeModal('modal-auth'); switchTab('admin');
         }
 
         async function handleLogin() {
             const username = document.getElementById('login-username').value.trim().toLowerCase();
             const password = document.getElementById('login-password').value;
             if (!username || !password) return showToast('Vui lòng nhập đầy đủ tên đăng nhập và mật khẩu!', 'error');
-
             if (username === DEFAULT_ADMIN_USER) {
                 try {
-                    const res = await fetch(`${WORKER_API_URL}/api/admin/login`, {
-                        method: 'POST', headers: { 'Content-Type': 'application/json' },
-                        body: JSON.stringify({ username, password })
-                    });
-                    if (res.status === 401) {
-                        const errData = await res.json().catch(() => ({}));
-                        return showToast(errData.error || 'Sai mật khẩu Admin!', 'error');
-                    }
+                    const res = await fetch(`${WORKER_API_URL}/api/admin/login`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ username, password }) });
                     const data = await res.json().catch(() => ({}));
+                    if (res.status === 401) return showToast(data.error || 'Sai mật khẩu Admin!', 'error');
                     if (res.ok && data.ok && data.token) {
-                        sessionStorage.removeItem('ldu_admin_key_session');
-                        localStorage.removeItem('ldu_user_token');
+                        sessionStorage.removeItem('ldu_admin_key_session'); localStorage.removeItem('ldu_user_token');
                         localStorage.setItem('ldu_admin_token', data.token);
                         finalizeAdminLogin('FULL ACCESS • CLOUD SYNC');
                         return showToast('Đăng nhập tài khoản Admin thành công!');
                     }
                     return showToast(data.error || 'Không thể xác thực Admin!', 'error');
-                } catch (e) {
-                    return showToast('Lỗi kết nối Worker khi đăng nhập Admin!', 'error');
-                }
+                } catch (e) { return showToast('Lỗi kết nối Worker khi đăng nhập Admin!', 'error'); }
             }
-
             try {
-                const res = await fetch(`${WORKER_API_URL}/api/user/login`, {
-                    method: 'POST', headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ username, password })
-                });
+                const res = await fetch(`${WORKER_API_URL}/api/user/login`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ username, password }) });
                 const data = await res.json().catch(() => ({}));
-                if (res.status === 401 || !res.ok || !data.ok) {
-                    return showToast(data.error || 'Sai tên đăng nhập hoặc mật khẩu!', 'error');
-                }
-                localStorage.removeItem('ldu_admin_token');
-                sessionStorage.removeItem('ldu_admin_key_session');
+                if (res.status === 401 || !res.ok || !data.ok) return showToast(data.error || 'Sai tên đăng nhập hoặc mật khẩu!', 'error');
+                localStorage.removeItem('ldu_admin_token'); sessionStorage.removeItem('ldu_admin_key_session');
                 if (data.token) localStorage.setItem('ldu_user_token', data.token);
-                state.isAdminSession = false;
-                state.currentUser = username;
-                mergeServerUser(data.user);
-                saveAll();
-                await loadBootstrapFromServer();
-                updateAuthUI();
-                switchRole(getEffectiveRole(), true);
-                updateStats();
-                renderKeysTable();
-                renderHistoryTable();
-                document.getElementById('login-password').value = '';
-                closeModal('modal-auth');
-                switchTab('buy-key');
-                showToast(`Đăng nhập thành công! Chào mừng ${username}`);
-                showAnnouncementIfEnabled();
-            } catch (e) {
-                showToast('Lỗi kết nối Worker khi đăng nhập!', 'error');
-            }
+                state.isAdminSession = false; state.currentUser = username;
+                mergeServerUser(data.user); saveAll(); await loadBootstrapFromServer();
+                updateAuthUI(); switchRole(getEffectiveRole(), true); updateStats(); renderKeysTable(); renderHistoryTable();
+                document.getElementById('login-password').value = ''; closeModal('modal-auth'); switchTab('buy-key');
+                showToast(`Đăng nhập thành công! Chào mừng ${username}`); showAnnouncementIfEnabled();
+            } catch (e) { showToast('Lỗi kết nối Worker khi đăng nhập!', 'error'); }
         }
 
         function openChangePasswordModal() {
             if (!state.currentUser) { showToast('Vui lòng đăng nhập để đổi mật khẩu!', 'error'); return openAuthModal('login'); }
-            document.getElementById('cp-old').value = '';
-            document.getElementById('cp-new').value = '';
-            document.getElementById('cp-confirm').value = '';
+            ['cp-old', 'cp-new', 'cp-confirm'].forEach(id => document.getElementById(id).value = '');
             openModal('modal-change-password');
         }
 
         async function handleChangePassword() {
-            const oldPw = document.getElementById('cp-old').value;
-            const newPw = document.getElementById('cp-new').value;
-            const confirmPw = document.getElementById('cp-confirm').value;
+            const oldPw = document.getElementById('cp-old').value, newPw = document.getElementById('cp-new').value, confirmPw = document.getElementById('cp-confirm').value;
             if (!newPw || newPw.length < 4) return showToast('Mật khẩu mới tối thiểu 4 ký tự!', 'error');
             if (newPw !== confirmPw) return showToast('Xác nhận mật khẩu mới không khớp!', 'error');
-
             try {
-                if (isCurrentUserAdmin()) {
-                    const res = await fetch(`${WORKER_API_URL}/api/admin/change-password`, {
-                        method: 'POST', headers: getAdminHeaders(true),
-                        body: JSON.stringify({ oldPassword: oldPw, newPassword: newPw })
-                    });
-                    const data = await res.json().catch(() => ({}));
-                    if (!res.ok || !data.ok) return showToast(data.error || 'Mật khẩu Admin hiện tại không đúng!', 'error');
-                    if (data.token) localStorage.setItem('ldu_admin_token', data.token);
-                    closeModal('modal-change-password');
-                    return showToast('Đã đổi mật khẩu Admin trên hệ thống!');
-                } else {
-                    const res = await fetch(`${WORKER_API_URL}/api/user/change-password`, {
-                        method: 'POST', headers: getUserHeaders(true),
-                        body: JSON.stringify({ oldPassword: oldPw, newPassword: newPw })
-                    });
-                    const data = await res.json().catch(() => ({}));
-                    if (!res.ok || !data.ok) return showToast(data.error || 'Mật khẩu hiện tại không đúng!', 'error');
-                    if (data.token) localStorage.setItem('ldu_user_token', data.token);
-                    closeModal('modal-change-password');
-                    return showToast('Đổi mật khẩu thành công!');
-                }
-            } catch (e) {
-                showToast('Lỗi kết nối Worker khi đổi mật khẩu!', 'error');
-            }
+                const url = isCurrentUserAdmin() ? `${WORKER_API_URL}/api/admin/change-password` : `${WORKER_API_URL}/api/user/change-password`;
+                const headers = isCurrentUserAdmin() ? getAdminHeaders(true) : getUserHeaders(true);
+                const res = await fetch(url, { method: 'POST', headers, body: JSON.stringify({ oldPassword: oldPw, newPassword: newPw }) });
+                const data = await res.json().catch(() => ({}));
+                if (!res.ok || !data.ok) return showToast(data.error || 'Mật khẩu hiện tại không đúng!', 'error');
+                if (data.token) localStorage.setItem(isCurrentUserAdmin() ? 'ldu_admin_token' : 'ldu_user_token', data.token);
+                closeModal('modal-change-password'); showToast('Đổi mật khẩu thành công!');
+            } catch (e) { showToast('Lỗi kết nối Worker khi đổi mật khẩu!', 'error'); }
         }
 
         async function logoutUser() {
-            if (isCurrentUserAdmin()) {
-                try { await fetch(`${WORKER_API_URL}/api/admin/logout`, { method: 'POST', headers: getAdminHeaders() }); } catch (e) {}
-            }
-            localStorage.removeItem('ldu_admin_token');
-            localStorage.removeItem('ldu_user_token');
-            sessionStorage.removeItem('ldu_admin_key_session');
-            state.isAdminSession = false;
-            state.currentUser = '';
-            loadCurrentUserIntoState();
-            saveAll();
-            updateAuthUI();
-            switchRole('retail', true);
-            switchTab('buy-key');
-            updateStats();
-            renderHistoryTable();
-            showToast('Đã đăng xuất tài khoản.');
-            openAuthModal('login');
+            if (isCurrentUserAdmin()) { try { await fetch(`${WORKER_API_URL}/api/admin/logout`, { method: 'POST', headers: getAdminHeaders() }); } catch (e) {} }
+            localStorage.removeItem('ldu_admin_token'); localStorage.removeItem('ldu_user_token'); sessionStorage.removeItem('ldu_admin_key_session');
+            state.isAdminSession = false; state.currentUser = '';
+            loadCurrentUserIntoState(); saveAll(); updateAuthUI(); switchRole('retail', true); switchTab('buy-key'); updateStats(); renderHistoryTable();
+            showToast('Đã đăng xuất tài khoản.'); openAuthModal('login');
         }
 
-        // ==================== UI UTILS ====================
         function showToast(msg, type = 'success') {
-            const c = document.getElementById('toast-container');
-            const el = document.createElement('div');
-            const cls = type === 'error' ? 'border-rose-500/50 bg-[#230e17] text-rose-100' : 'border-emerald-400/50 bg-[#0b1f1c] text-emerald-100';
-            el.className = `pointer-events-auto border ${cls} px-4 py-3 rounded-2xl text-xs font-bold shadow-lg`;
-            el.textContent = msg;
-            c.appendChild(el);
-            setTimeout(() => el.remove(), 3500);
+            const c = document.getElementById('toast-container'), el = document.createElement('div');
+            el.className = `pointer-events-auto border ${type === 'error' ? 'border-rose-500/50 bg-[#230e17] text-rose-100' : 'border-emerald-400/50 bg-[#0b1f1c] text-emerald-100'} px-4 py-3 rounded-2xl text-xs font-bold shadow-lg`;
+            el.textContent = msg; c.appendChild(el); setTimeout(() => el.remove(), 3500);
         }
 
         function copyText(txt, msg = 'Đã sao chép!') {
-            const ta = document.createElement('textarea');
-            ta.value = txt; document.body.appendChild(ta); ta.select();
+            const ta = document.createElement('textarea'); ta.value = txt; document.body.appendChild(ta); ta.select();
             try { document.execCommand('copy'); showToast(msg); } catch (e) { showToast('Không thể copy', 'error'); }
             ta.remove();
         }
 
         function switchRole(role, silent = false) {
-            const desired = role === 'ctv' ? 'ctv' : 'retail';
-            const isAdmin = isCurrentUserAdmin();
-            const userObj = getCurrentUserObj();
+            const desired = role === 'ctv' ? 'ctv' : 'retail', isAdmin = isCurrentUserAdmin(), userObj = getCurrentUserObj();
             const isCTVAccount = Boolean(isAdmin || (userObj && userObj.role === 'ctv'));
-
-            if (desired === 'ctv' && !isCTVAccount) {
-                if (!silent) showToast('Tài khoản Khách Lẻ không thể chuyển sang hoặc mua key CTV! Vui lòng liên hệ Admin để nâng hạng.', 'error');
-                state.role = 'retail';
-            } else {
-                state.role = desired;
-            }
-
+            if (desired === 'ctv' && !isCTVAccount) { if (!silent) showToast('Tài khoản Khách Lẻ không thể chuyển sang CTV!', 'error'); state.role = 'retail'; }
+            else state.role = desired;
             const isCTV = state.role === 'ctv';
             document.getElementById('wallet-card').classList.toggle('member-theme', !isCTV);
             document.getElementById('role-btn-retail').className = !isCTV ? 'py-1.5 rounded-lg text-[11px] font-bold bg-cyan-400 text-slate-950 transition-all cursor-pointer' : 'py-1.5 rounded-lg text-[11px] font-bold text-slate-300 hover:text-white transition-all cursor-pointer';
             document.getElementById('role-btn-ctv').className = isCTV ? 'py-1.5 rounded-lg text-[11px] font-bold bg-amber-400 text-slate-950 transition-all cursor-pointer flex items-center justify-center gap-1' : isCTVAccount ? 'py-1.5 rounded-lg text-[11px] font-bold text-slate-300 hover:text-white transition-all cursor-pointer flex items-center justify-center gap-1' : 'py-1.5 rounded-lg text-[11px] font-bold text-slate-400 opacity-70 transition-all cursor-not-allowed flex items-center justify-center gap-1';
-
-            const lockIcon = document.getElementById('role-btn-ctv-lock');
-            if (lockIcon) lockIcon.classList.toggle('hidden', isCTVAccount);
-
-            if (isAdmin) {
-                document.getElementById('wallet-role-label').textContent = 'Quản Trị Viên (ADMIN)';
-                document.getElementById('wallet-tier-badge').textContent = isCTV ? 'ADMIN • ĐANG XEM CTV' : 'ADMIN • FULL ACCESS';
-            } else {
-                document.getElementById('wallet-role-label').textContent = isCTVAccount ? 'Cộng Tác Viên (CTV)' : 'Khách Lẻ';
-                document.getElementById('wallet-tier-badge').textContent = isCTVAccount ? 'CTV TIER • GIÁ ĐẠI LÝ' : 'STANDARD • RETAIL';
-            }
+            document.getElementById('role-btn-ctv-lock')?.classList.toggle('hidden', isCTVAccount);
+            document.getElementById('wallet-role-label').textContent = isAdmin ? 'Quản Trị Viên (ADMIN)' : (isCTVAccount ? 'Cộng Tác Viên (CTV)' : 'Khách Lẻ');
+            document.getElementById('wallet-tier-badge').textContent = isAdmin ? (isCTV ? 'ADMIN • ĐANG XEM CTV' : 'ADMIN • FULL ACCESS') : (isCTVAccount ? 'CTV TIER • GIÁ ĐẠI LÝ' : 'STANDARD • RETAIL');
             document.getElementById('pricing-tier-hint').textContent = isCTV ? 'Bảng giá ưu đãi CTV' : 'Bảng giá Khách Lẻ';
             document.getElementById('receipt-role').textContent = isCTV ? 'Cộng Tác Viên (CTV)' : 'Khách Lẻ';
             document.getElementById('prefix-card').classList.toggle('hidden', isCTV);
@@ -1627,10 +1321,7 @@ html_code = r'''<!DOCTYPE html>
             document.getElementById('nav-keys-label').textContent = isCTV ? 'Key Đã Mua (CTV)' : 'Key Đã Mua';
             document.getElementById('keys-view-title').textContent = isCTV ? 'Key Đã Mua • CTV' : 'Key Đã Mua • Khách Lẻ';
             document.getElementById('keys-view-role-badge').textContent = isCTV ? 'Lịch Sử CTV' : 'Lịch Sử Khách Lẻ';
-            renderPackages();
-            recalculateTotal();
-            renderKeysTable();
-            updateStats();
+            renderPackages(); recalculateTotal(); renderKeysTable(); updateStats();
         }
 
         function updateStats() {
@@ -1646,39 +1337,26 @@ html_code = r'''<!DOCTYPE html>
         function renderPackages() {
             const isCTV = state.role === 'ctv';
             document.getElementById('duration-grid').innerHTML = state.packages.map(p => {
-                const active = p.id === state.selectedPkgId;
-                const price = isCTV ? p.ctv : p.retail;
-                const stock = getActiveStock(p.name);
-                return `<div onclick="selectPkg('${escapeHtml(p.id)}')" class="rounded-2xl p-3.5 text-center cursor-pointer transition-all ${active ? 'bg-gradient-to-b from-violet-600/30 to-cyan-500/15 border-2 border-violet-400' : 'bg-[#090d1a] border border-slate-800 hover:border-slate-600'}">
-                    <div class="font-bold text-white text-sm">${escapeHtml(p.name)}</div>
-                    <div class="font-mono font-extrabold ${isCTV ? 'text-emerald-400' : 'text-cyan-300'} text-xs mt-1">${formatVND(price)}</div>
-                    <div class="text-[10px] ${stock > 0 ? 'text-emerald-400' : 'text-rose-400'} mt-1">Còn ${stock} key</div>
-                </div>`;
+                const active = p.id === state.selectedPkgId, stock = getActiveStock(p.name);
+                return `<div onclick="selectPkg('${escapeHtml(p.id)}')" class="rounded-2xl p-3.5 text-center cursor-pointer transition-all ${active ? 'bg-gradient-to-b from-violet-600/30 to-cyan-500/15 border-2 border-violet-400' : 'bg-[#090d1a] border border-slate-800 hover:border-slate-600'}"><div class="font-bold text-white text-sm">${escapeHtml(p.name)}</div><div class="font-mono font-extrabold ${isCTV ? 'text-emerald-400' : 'text-cyan-300'} text-xs mt-1">${formatVND(isCTV ? p.ctv : p.retail)}</div><div class="text-[10px] ${stock > 0 ? 'text-emerald-400' : 'text-rose-400'} mt-1">Còn ${stock} key</div></div>`;
             }).join('');
         }
 
         function selectPkg(id) { state.selectedPkgId = id; renderPackages(); recalculateTotal(); }
-        function adjustQty(d) {
-            const el = document.getElementById('input-qty');
-            el.value = Math.min(500, Math.max(1, (parseInt(el.value, 10) || 1) + d));
-            recalculateTotal();
-        }
+        function adjustQty(d) { const el = document.getElementById('input-qty'); el.value = Math.min(500, Math.max(1, (parseInt(el.value, 10) || 1) + d)); recalculateTotal(); }
 
         function recalculateTotal() {
-            const isCTV = state.role === 'ctv';
-            const pkg = state.packages.find(p => p.id === state.selectedPkgId) || state.packages[0];
+            const isCTV = state.role === 'ctv', pkg = state.packages.find(p => p.id === state.selectedPkgId) || state.packages[0];
             if (!pkg) return;
             const qty = Math.min(500, Math.max(1, parseInt(document.getElementById('input-qty').value, 10) || 1));
-            const unit = isCTV ? pkg.ctv : pkg.retail;
-            const subtotal = unit * qty;
+            const unit = isCTV ? pkg.ctv : pkg.retail, subtotal = unit * qty;
             const discount = (!isCTV && qty >= 10) ? Math.round(subtotal * 0.05) : 0;
-            const total = subtotal - discount;
             const prefix = isCTV ? '' : (document.getElementById('input-prefix').value.trim() || state.settings.defaultPrefix);
             document.getElementById('prefix-preview').textContent = isCTV ? 'A8F2-9K1L-3M7P' : `${prefix}-A8F2-9K1L`;
             document.getElementById('receipt-duration').textContent = pkg.name;
             document.getElementById('receipt-unit').textContent = formatVND(unit);
             document.getElementById('receipt-discount').textContent = discount ? '-' + formatVND(discount) : '0 đ';
-            document.getElementById('receipt-total').textContent = formatVND(total);
+            document.getElementById('receipt-total').textContent = formatVND(subtotal - discount);
         }
 
         async function purchaseKeys() {
@@ -1686,72 +1364,31 @@ html_code = r'''<!DOCTYPE html>
             if (isCurrentUserAdmin()) return showToast('Admin vui lòng vào mục 3. Kho Key Riêng để lấy key.', 'error');
             const pkg = state.packages.find(p => p.id === state.selectedPkgId) || state.packages[0];
             const qty = Math.min(500, Math.max(1, parseInt(document.getElementById('input-qty').value, 10) || 1));
-            const btn = document.getElementById('btn-buy-keys');
-            if (btn) btn.disabled = true;
-
+            const btn = document.getElementById('btn-buy-keys'); if (btn) btn.disabled = true;
             try {
-                const res = await fetch(`${WORKER_API_URL}/api/user/buy-keys`, {
-                    method: 'POST',
-                    headers: getUserHeaders(true),
-                    body: JSON.stringify({ pkgId: pkg.id, qty })
-                });
+                const res = await fetch(`${WORKER_API_URL}/api/user/buy-keys`, { method: 'POST', headers: getUserHeaders(true), body: JSON.stringify({ pkgId: pkg.id, qty }) });
                 const data = await res.json().catch(() => ({}));
-                if (!res.ok || !data.ok) {
-                    return showToast(data.error || 'Không thể mua key!', 'error');
-                }
+                if (!res.ok || !data.ok) return showToast(data.error || 'Không thể mua key!', 'error');
                 if (data.user) mergeServerUser(data.user);
                 if (data.vaultSummary) state.vaultSummary = data.vaultSummary;
                 const takenKeys = Array.isArray(data.purchased) ? data.purchased : [];
                 state.lastCreatedKeys = takenKeys.map(k => k.key);
-
-                const listEl = document.getElementById('created-keys-list');
-                if (listEl) {
-                    listEl.innerHTML = takenKeys.map(k => `
-                        <div class="flex items-center justify-between bg-[#111629] border border-slate-800 rounded-xl px-3 py-2">
-                            <code class="font-mono text-xs text-cyan-300 font-bold break-all">${escapeHtml(k.key)}</code>
-                            <button data-key="${escapeHtml(k.key)}" onclick="copyText(this.dataset.key)" class="ml-2 shrink-0 px-2 py-1 rounded-lg bg-slate-800 hover:bg-violet-600 text-[10px] font-bold text-white cursor-pointer">Copy</button>
-                        </div>
-                    `).join('');
-                }
-
-                renderPackages();
-                updateStats();
-                renderKeysTable();
-                renderHistoryTable();
-                openModal('modal-keys-created');
+                document.getElementById('created-keys-list').innerHTML = takenKeys.map(k => `<div class="flex items-center justify-between bg-[#111629] border border-slate-800 rounded-xl px-3 py-2"><code class="font-mono text-xs text-cyan-300 font-bold break-all">${escapeHtml(k.key)}</code><button data-key="${escapeHtml(k.key)}" onclick="copyText(this.dataset.key)" class="ml-2 shrink-0 px-2 py-1 rounded-lg bg-slate-800 hover:bg-violet-600 text-[10px] font-bold text-white cursor-pointer">Copy</button></div>`).join('');
+                renderPackages(); updateStats(); renderKeysTable(); renderHistoryTable(); openModal('modal-keys-created');
                 showToast(`Đã xuất thành công ${takenKeys.length} key gói ${pkg.name}!`);
-            } catch (e) {
-                showToast('Lỗi kết nối Worker khi mua key!', 'error');
-            } finally {
-                if (btn) btn.disabled = false;
-            }
+            } catch (e) { showToast('Lỗi kết nối Worker khi mua key!', 'error'); } finally { if (btn) btn.disabled = false; }
         }
 
         function renderKeysTable() {
             const tbody = document.getElementById('keys-table-body');
-            if (!tbody) return;
-            if (!state.currentUser) {
-                tbody.innerHTML = '<tr><td colspan="4" class="py-8 text-center text-slate-500">Vui lòng đăng nhập để xem key đã mua.</td></tr>';
-                return;
-            }
+            if (!state.currentUser) { tbody.innerHTML = '<tr><td colspan="4" class="py-8 text-center text-slate-500">Vui lòng đăng nhập để xem key đã mua.</td></tr>'; return; }
             const q = (document.getElementById('key-search-input').value || '').toLowerCase();
             const list = getCurrentUserPurchasedKeys(state.role).filter(k => String(k.key || '').toLowerCase().includes(q));
-            tbody.innerHTML = list.length ? list.map(k => `<tr>
-                <td class="py-3 px-4 font-mono text-xs text-cyan-300 font-bold break-all">${escapeHtml(k.key)}</td>
-                <td class="py-3 px-4 text-white">${escapeHtml(k.pkgName)}</td>
-                <td class="py-3 px-4 text-xs text-slate-400">${escapeHtml(k.time || '')}</td>
-                <td class="py-3 px-4 text-right"><button data-key="${escapeHtml(k.key)}" onclick="copyText(this.dataset.key)" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-violet-600 text-xs text-white cursor-pointer">Copy</button></td>
-            </tr>`).join('') : '<tr><td colspan="4" class="py-8 text-center text-slate-500">Bạn chưa mua key nào. Key chỉ xuất hiện sau khi thanh toán mua key.</td></tr>';
+            tbody.innerHTML = list.length ? list.map(k => `<tr><td class="py-3 px-4 font-mono text-xs text-cyan-300 font-bold break-all">${escapeHtml(k.key)}</td><td class="py-3 px-4 text-white">${escapeHtml(k.pkgName)}</td><td class="py-3 px-4 text-xs text-slate-400">${escapeHtml(k.time || '')}</td><td class="py-3 px-4 text-right"><button data-key="${escapeHtml(k.key)}" onclick="copyText(this.dataset.key)" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-violet-600 text-xs text-white cursor-pointer">Copy</button></td></tr>`).join('') : '<tr><td colspan="4" class="py-8 text-center text-slate-500">Bạn chưa mua key nào. Key chỉ xuất hiện sau khi thanh toán mua key.</td></tr>';
         }
 
         function renderHistoryTable() {
-            document.getElementById('history-table-body').innerHTML = state.history.length
-                ? state.history.map(h => `<tr>
-                    <td class="py-3 px-4 text-xs text-slate-400 font-mono">${escapeHtml(h.time)}</td>
-                    <td class="py-3 px-4 font-mono font-bold ${h.amount >= 0 ? 'text-emerald-400' : 'text-rose-400'}">${h.amount >= 0 ? '+' : ''}${formatVND(h.amount)}</td>
-                    <td class="py-3 px-4 text-xs text-slate-300">${escapeHtml(h.note)}</td>
-                </tr>`).join('')
-                : '<tr><td colspan="3" class="py-8 text-center text-slate-500">Chưa có biến động số dư nào.</td></tr>';
+            document.getElementById('history-table-body').innerHTML = state.history.length ? state.history.map(h => `<tr><td class="py-3 px-4 text-xs text-slate-400 font-mono">${escapeHtml(h.time)}</td><td class="py-3 px-4 font-mono font-bold ${h.amount >= 0 ? 'text-emerald-400' : 'text-rose-400'}">${h.amount >= 0 ? '+' : ''}${formatVND(h.amount)}</td><td class="py-3 px-4 text-xs text-slate-300">${escapeHtml(h.note)}</td></tr>`).join('') : '<tr><td colspan="3" class="py-8 text-center text-slate-500">Chưa có biến động số dư nào.</td></tr>';
         }
 
         function setDepositAmount(amt) {
@@ -1767,41 +1404,20 @@ html_code = r'''<!DOCTYPE html>
             const amount = parseInt(document.getElementById('deposit-amount-input').value, 10) || 0;
             if (amount < 5000) return showToast('Số tiền nạp tối thiểu là 5.000 đ!', 'error');
             const note = document.getElementById('transfer-note').textContent;
-            const btn = document.getElementById('btn-submit-deposit');
-            if (btn) btn.disabled = true;
+            const btn = document.getElementById('btn-submit-deposit'); if (btn) btn.disabled = true;
             try {
-                const res = await fetch(`${WORKER_API_URL}/api/topup-request`, {
-                    method: 'POST', headers: getUserHeaders(true),
-                    body: JSON.stringify({ amount, note })
-                });
+                const res = await fetch(`${WORKER_API_URL}/api/topup-request`, { method: 'POST', headers: getUserHeaders(true), body: JSON.stringify({ amount, note }) });
                 const data = await res.json().catch(() => ({}));
                 if (!res.ok || !data.ok) return showToast(data.error || 'Không thể gửi yêu cầu nạp!', 'error');
-                closeModal('modal-deposit');
-                showToast(`Đã gửi yêu cầu nạp ${formatVND(amount)} (${data.request?.id || ''})! Chờ Admin duyệt.`);
-            } catch (e) {
-                showToast('Lỗi kết nối Worker khi gửi yêu cầu nạp!', 'error');
-            } finally {
-                if (btn) btn.disabled = false;
-            }
+                closeModal('modal-deposit'); showToast(`Đã gửi yêu cầu nạp ${formatVND(amount)} (${data.request?.id || ''})! Chờ Admin duyệt.`);
+            } catch (e) { showToast('Lỗi kết nối Worker khi gửi yêu cầu nạp!', 'error'); } finally { if (btn) btn.disabled = false; }
         }
 
-        function openDepositModal() {
-            if (!state.currentUser) { showToast('Vui lòng đăng nhập để nạp tiền!', 'error'); return openAuthModal('login'); }
-            updateQrPreview();
-            openModal('modal-deposit');
-        }
+        function openDepositModal() { if (!state.currentUser) { showToast('Vui lòng đăng nhập để nạp tiền!', 'error'); return openAuthModal('login'); } updateQrPreview(); openModal('modal-deposit'); }
 
-        // ==================== ADMIN ====================
         function switchAdminTab(tab) {
-            ['prices', 'deposits', 'vault', 'settings', 'users'].forEach(t => {
-                document.getElementById(`admin-tab-${t}`)?.classList.toggle('hidden', t !== tab);
-            });
-            document.querySelectorAll('.admin-tab-btn').forEach(btn => {
-                const active = btn.dataset.tab === tab;
-                btn.className = active
-                    ? 'admin-tab-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-violet-600 text-white whitespace-nowrap cursor-pointer'
-                    : 'admin-tab-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-800 text-slate-300 hover:text-white whitespace-nowrap cursor-pointer';
-            });
+            ['prices', 'deposits', 'vault', 'settings', 'users'].forEach(t => document.getElementById(`admin-tab-${t}`)?.classList.toggle('hidden', t !== tab));
+            document.querySelectorAll('.admin-tab-btn').forEach(btn => btn.className = btn.dataset.tab === tab ? 'admin-tab-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-violet-600 text-white whitespace-nowrap cursor-pointer' : 'admin-tab-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-800 text-slate-300 hover:text-white whitespace-nowrap cursor-pointer');
             if (tab === 'vault') loadAdminVaults();
             if (tab === 'users') loadAdminUsers();
             if (tab === 'deposits') loadAdminDeposits();
@@ -1814,136 +1430,75 @@ html_code = r'''<!DOCTYPE html>
             Object.keys(state.vaults || {}).forEach(p => { if (p && p !== 'ctvbyuser') set.add(p); });
             return ['retail', ...Array.from(set).filter(x => x !== 'retail').sort()];
         }
-
-        function setAdminVaultPool(pool) {
-            adminVaultPool = pool || 'retail';
-            renderAdminVault();
-        }
+        function setAdminVaultPool(pool) { adminVaultPool = pool || 'retail'; renderAdminVault(); }
 
         async function loadAdminVaults() {
             try {
                 const res = await fetch(`${WORKER_API_URL}/api/admin/vaults`, { headers: getAdminHeaders(), cache: 'no-store' });
-                if (res.status === 401) { showToast('Phiên Admin đã hết hạn, vui lòng đăng nhập lại!', 'error'); return false; }
+                if (res.status === 401) { showToast('Phiên Admin đã hết hạn!', 'error'); return false; }
                 const data = await res.json();
-                if (data && data.ok) {
-                    state.vaults = data.vaults || { retail: [] };
-                    if (data.summary) state.vaultSummary = data.summary;
-                    renderAdminVault();
-                    return true;
-                }
+                if (data && data.ok) { state.vaults = data.vaults || { retail: [] }; if (data.summary) state.vaultSummary = data.summary; renderAdminVault(); return true; }
             } catch (e) {}
-            renderAdminVault();
-            return false;
+            renderAdminVault(); return false;
         }
 
         function renderAdminVault() {
             const pools = getAdminVaultPoolsList();
             if (!pools.includes(adminVaultPool)) adminVaultPool = 'retail';
-
-            const btnWrap = document.getElementById('adm-vault-pool-buttons');
-            if (btnWrap) {
-                btnWrap.innerHTML = pools.map(p => {
-                    const count = (state.vaults[p] || []).length;
-                    const active = p === adminVaultPool;
-                    const label = p === 'retail' ? `Kho Khách Lẻ (${count})` : `CTV: ${p} (${count})`;
-                    const cls = active
-                        ? (p === 'retail' ? 'bg-cyan-500/20 text-cyan-300 border-cyan-500/40' : 'bg-amber-500/20 text-amber-300 border-amber-500/40')
-                        : 'bg-slate-800 text-slate-300 border-slate-700';
-                    return `<button onclick="setAdminVaultPool('${escapeHtml(p)}')" class="px-3 py-1.5 rounded-lg border text-xs font-bold cursor-pointer ${cls}">${escapeHtml(label)}</button>`;
-                }).join('');
-            }
-
-            const activeLabel = document.getElementById('adm-vault-active-label');
-            if (activeLabel) activeLabel.textContent = adminVaultPool === 'retail' ? 'retail (Khách Lẻ)' : `${adminVaultPool} (CTV riêng)`;
-
-            const pkgSel = document.getElementById('adm-vault-pkg');
-            if (pkgSel) {
-                const prev = pkgSel.value;
-                pkgSel.innerHTML = state.packages.map(p => `<option value="${escapeHtml(p.name)}" ${p.name === prev ? 'selected' : ''}>${escapeHtml(p.name)}</option>`).join('');
-            }
-
+            document.getElementById('adm-vault-pool-buttons').innerHTML = pools.map(p => {
+                const count = (state.vaults[p] || []).length, active = p === adminVaultPool;
+                const label = p === 'retail' ? `Kho Khách Lẻ (${count})` : `CTV: ${p} (${count})`;
+                const cls = active ? (p === 'retail' ? 'bg-cyan-500/20 text-cyan-300 border-cyan-500/40' : 'bg-amber-500/20 text-amber-300 border-amber-500/40') : 'bg-slate-800 text-slate-300 border-slate-700';
+                return `<button onclick="setAdminVaultPool('${escapeHtml(p)}')" class="px-3 py-1.5 rounded-lg border text-xs font-bold cursor-pointer ${cls}">${escapeHtml(label)}</button>`;
+            }).join('');
+            document.getElementById('adm-vault-active-label').textContent = adminVaultPool === 'retail' ? 'retail (Khách Lẻ)' : `${adminVaultPool} (CTV riêng)`;
+            const pkgSel = document.getElementById('adm-vault-pkg'); const prev = pkgSel.value;
+            pkgSel.innerHTML = state.packages.map(p => `<option value="${escapeHtml(p.name)}" ${p.name === prev ? 'selected' : ''}>${escapeHtml(p.name)}</option>`).join('');
             const list = state.vaults[adminVaultPool] || [];
-            document.getElementById('admin-vault-list').innerHTML = list.length ? list.map((k, idx) => `
-                <div class="flex items-center justify-between bg-[#090d1a] px-3 py-2 rounded-xl border border-slate-800 text-xs">
-                    <div>
-                        <code class="font-mono font-bold text-cyan-300">${escapeHtml(k.key)}</code>
-                        <span class="text-[11px] text-slate-400 ml-2">${escapeHtml(k.pkgName)} • ${escapeHtml(k.time || '')}</span>
-                    </div>
-                    <button onclick="adminDeleteVaultKey(${idx}, '${escapeHtml(k.key)}')" class="px-2 py-1 rounded bg-rose-600/80 hover:bg-rose-500 text-white text-[11px] font-bold cursor-pointer">Xóa</button>
-                </div>
-            `).join('') : `<div class="text-center py-6 text-slate-500 text-xs">Kho "${escapeHtml(adminVaultPool)}" đang trống.</div>`;
+            document.getElementById('admin-vault-list').innerHTML = list.length ? list.map((k, idx) => `<div class="flex items-center justify-between bg-[#090d1a] px-3 py-2 rounded-xl border border-slate-800 text-xs"><div><code class="font-mono font-bold text-cyan-300">${escapeHtml(k.key)}</code><span class="text-[11px] text-slate-400 ml-2">${escapeHtml(k.pkgName)} • ${escapeHtml(k.time || '')}</span></div><button onclick="adminDeleteVaultKey(${idx}, '${escapeHtml(k.key)}')" class="px-2 py-1 rounded bg-rose-600/80 hover:bg-rose-500 text-white text-[11px] font-bold cursor-pointer">Xóa</button></div>`).join('') : `<div class="text-center py-6 text-slate-500 text-xs">Kho "${escapeHtml(adminVaultPool)}" đang trống.</div>`;
         }
 
         async function adminAddManualKey() {
             const pkgName = document.getElementById('adm-vault-pkg').value;
-            const raw = document.getElementById('adm-vault-custom-key').value;
-            const lines = raw.split(/\r?\n/).map(s => s.trim()).filter(Boolean);
-            if (!lines.length) return showToast('Vui lòng dán ít nhất 1 key (mỗi dòng 1 key)!', 'error');
+            const lines = document.getElementById('adm-vault-custom-key').value.split(/\r?\n/).map(s => s.trim()).filter(Boolean);
+            if (!lines.length) return showToast('Vui lòng dán ít nhất 1 key!', 'error');
             try {
-                const res = await fetch(`${WORKER_API_URL}/api/admin/vaults/add`, {
-                    method: 'POST', headers: getAdminHeaders(true),
-                    body: JSON.stringify({ pool: adminVaultPool, pkgName, keys: lines })
-                });
+                const res = await fetch(`${WORKER_API_URL}/api/admin/vaults/add`, { method: 'POST', headers: getAdminHeaders(true), body: JSON.stringify({ pool: adminVaultPool, pkgName, keys: lines }) });
                 const data = await res.json().catch(() => ({}));
                 if (!res.ok || !data.ok) return showToast(data.error || 'Không thể thêm key!', 'error');
-                state.vaults[data.pool] = data.keys || [];
-                document.getElementById('adm-vault-custom-key').value = '';
-                renderAdminVault();
-                await loadBootstrapFromServer();
-                showToast(`Đã thêm ${data.added} key vào kho "${data.pool}"${data.skipped ? ` (bỏ qua ${data.skipped} trùng)` : ''}!`);
-            } catch (e) {
-                showToast('Lỗi kết nối Worker khi thêm key!', 'error');
-            }
+                state.vaults[data.pool] = data.keys || []; document.getElementById('adm-vault-custom-key').value = '';
+                renderAdminVault(); await loadBootstrapFromServer(); showToast(`Đã thêm ${data.added} key vào kho "${data.pool}"!`);
+            } catch (e) { showToast('Lỗi kết nối Worker khi thêm key!', 'error'); }
         }
 
         async function adminDeleteVaultKey(idx, keyVal) {
             try {
-                const res = await fetch(`${WORKER_API_URL}/api/admin/vaults/delete`, {
-                    method: 'POST', headers: getAdminHeaders(true),
-                    body: JSON.stringify({ pool: adminVaultPool, index: idx, key: keyVal })
-                });
+                const res = await fetch(`${WORKER_API_URL}/api/admin/vaults/delete`, { method: 'POST', headers: getAdminHeaders(true), body: JSON.stringify({ pool: adminVaultPool, index: idx, key: keyVal }) });
                 const data = await res.json().catch(() => ({}));
                 if (!res.ok || !data.ok) return showToast(data.error || 'Không thể xóa key!', 'error');
-                state.vaults[data.pool] = data.keys || [];
-                renderAdminVault();
-                await loadBootstrapFromServer();
-                showToast('Đã xóa key khỏi kho.');
-            } catch (e) {
-                showToast('Lỗi kết nối Worker khi xóa key!', 'error');
-            }
+                state.vaults[data.pool] = data.keys || []; renderAdminVault(); await loadBootstrapFromServer(); showToast('Đã xóa key khỏi kho.');
+            } catch (e) { showToast('Lỗi kết nối Worker khi xóa key!', 'error'); }
         }
 
         function renderAdminPrices() {
-            document.getElementById('admin-prices-list').innerHTML = state.packages.map((p, i) => `<div class="grid grid-cols-3 gap-2 items-center bg-[#090d1a] p-2.5 rounded-xl border border-slate-800">
-                <span class="font-bold text-xs text-white">${escapeHtml(p.name)}</span>
-                <input id="adm-ret-${i}" type="number" value="${p.retail}" class="h-9 px-2 rounded-lg bg-[#111629] border border-slate-700 font-mono text-xs text-cyan-300" placeholder="Khách lẻ">
-                <input id="adm-ctv-${i}" type="number" value="${p.ctv}" class="h-9 px-2 rounded-lg bg-[#111629] border border-slate-700 font-mono text-xs text-emerald-400" placeholder="CTV">
-            </div>`).join('');
+            document.getElementById('admin-prices-list').innerHTML = state.packages.map((p, i) => `<div class="grid grid-cols-3 gap-2 items-center bg-[#090d1a] p-2.5 rounded-xl border border-slate-800"><span class="font-bold text-xs text-white">${escapeHtml(p.name)}</span><input id="adm-ret-${i}" type="number" value="${p.retail}" class="h-9 px-2 rounded-lg bg-[#111629] border border-slate-700 font-mono text-xs text-cyan-300"><input id="adm-ctv-${i}" type="number" value="${p.ctv}" class="h-9 px-2 rounded-lg bg-[#111629] border border-slate-700 font-mono text-xs text-emerald-400"></div>`).join('');
         }
 
         async function saveAdminPrices() {
-            state.packages.forEach((p, i) => {
-                p.retail = parseInt(document.getElementById(`adm-ret-${i}`).value, 10) || p.retail;
-                p.ctv = parseInt(document.getElementById(`adm-ctv-${i}`).value, 10) || p.ctv;
-            });
+            state.packages.forEach((p, i) => { p.retail = parseInt(document.getElementById(`adm-ret-${i}`).value, 10) || p.retail; p.ctv = parseInt(document.getElementById(`adm-ctv-${i}`).value, 10) || p.ctv; });
             saveAll(); renderPackages(); recalculateTotal();
             try {
-                const res = await fetch(`${WORKER_API_URL}/api/admin/packages`, {
-                    method: 'POST', headers: getAdminHeaders(true),
-                    body: JSON.stringify({ packages: state.packages })
-                });
+                const res = await fetch(`${WORKER_API_URL}/api/admin/packages`, { method: 'POST', headers: getAdminHeaders(true), body: JSON.stringify({ packages: state.packages }) });
                 if (!res.ok) return showToast('Lỗi lưu bảng giá lên server!', 'error');
                 showToast('Đã lưu bảng giá lên Firebase!');
-            } catch (e) {
-                showToast('Lỗi kết nối Worker!', 'error');
-            }
+            } catch (e) { showToast('Lỗi kết nối Worker!', 'error'); }
         }
 
         async function loadAdminDeposits() {
             let ok = false;
             try {
                 const res = await fetch(`${WORKER_API_URL}/api/admin/deposits`, { headers: getAdminHeaders(), cache: 'no-store' });
-                if (res.status === 401) { showToast('Phiên Admin đã hết hạn, vui lòng đăng nhập lại!', 'error'); return false; }
+                if (res.status === 401) { showToast('Phiên Admin đã hết hạn!', 'error'); return false; }
                 const data = await res.json();
                 if (data.ok && Array.isArray(data.requests)) { state.deposits = data.requests; ok = true; }
             } catch (e) {}
@@ -1951,59 +1506,35 @@ html_code = r'''<!DOCTYPE html>
             document.getElementById('admin-dep-badge').textContent = pending;
             const navBadge = document.getElementById('nav-admin-dep-badge');
             if (navBadge) { navBadge.textContent = pending; navBadge.classList.toggle('hidden', pending === 0); }
-            document.getElementById('admin-deposits-list').innerHTML = state.deposits.length ? state.deposits.map(d => `<div class="flex flex-wrap items-center justify-between gap-2 bg-[#090d1a] p-3 rounded-xl border border-slate-800 text-xs">
-                <div><span class="font-mono font-bold text-white">${escapeHtml(d.id)}</span> • <span class="text-white font-bold">${escapeHtml(d.username)}</span> • <span class="text-emerald-400 font-mono font-bold">${formatVND(d.amount)}</span><div class="text-slate-400 text-[11px]">${escapeHtml(d.note || '')} • ${escapeHtml(d.createdAt || '')}</div></div>
-                <div class="flex gap-1.5">
-                    ${d.status === 'pending'
-                        ? `<button onclick="adminDepositAction('${escapeHtml(d.id)}', 'approve')" class="px-2.5 py-1 rounded-lg bg-emerald-500 text-slate-950 font-bold cursor-pointer">Duyệt</button>
-                           <button onclick="adminDepositAction('${escapeHtml(d.id)}', 'reject')" class="px-2.5 py-1 rounded-lg bg-rose-600 text-white font-bold cursor-pointer">Từ chối</button>`
-                        : `<span class="px-2 py-1 rounded-lg bg-slate-800 text-slate-300 font-bold">${d.status === 'approved' ? 'Đã duyệt' : 'Đã từ chối'}</span>`}
-                </div>
-            </div>`).join('') : '<div class="text-center py-6 text-slate-500 text-xs">Chưa có yêu cầu nạp nào.</div>';
+            document.getElementById('admin-deposits-list').innerHTML = state.deposits.length ? state.deposits.map(d => `<div class="flex flex-wrap items-center justify-between gap-2 bg-[#090d1a] p-3 rounded-xl border border-slate-800 text-xs"><div><span class="font-mono font-bold text-white">${escapeHtml(d.id)}</span> • <span class="text-white font-bold">${escapeHtml(d.username)}</span> • <span class="text-emerald-400 font-mono font-bold">${formatVND(d.amount)}</span><div class="text-slate-400 text-[11px]">${escapeHtml(d.note || '')} • ${escapeHtml(d.createdAt || '')}</div></div><div class="flex gap-1.5">${d.status === 'pending' ? `<button onclick="adminDepositAction('${escapeHtml(d.id)}', 'approve')" class="px-2.5 py-1 rounded-lg bg-emerald-500 text-slate-950 font-bold cursor-pointer">Duyệt</button><button onclick="adminDepositAction('${escapeHtml(d.id)}', 'reject')" class="px-2.5 py-1 rounded-lg bg-rose-600 text-white font-bold cursor-pointer">Từ chối</button>` : `<span class="px-2 py-1 rounded-lg bg-slate-800 text-slate-300 font-bold">${d.status === 'approved' ? 'Đã duyệt' : 'Đã từ chối'}</span>`}</div></div>`).join('') : '<div class="text-center py-6 text-slate-500 text-xs">Chưa có yêu cầu nạp nào.</div>';
             return ok;
         }
 
         async function adminDepositAction(reqId, action) {
             try {
-                const res = await fetch(`${WORKER_API_URL}/api/admin/deposit-action`, {
-                    method: 'POST', headers: getAdminHeaders(true),
-                    body: JSON.stringify({ reqId, action })
-                });
-                if (res.status === 401) return showToast('Phiên Admin hết hạn, vui lòng đăng nhập lại!', 'error');
+                const res = await fetch(`${WORKER_API_URL}/api/admin/deposit-action`, { method: 'POST', headers: getAdminHeaders(true), body: JSON.stringify({ reqId, action }) });
+                if (res.status === 401) return showToast('Phiên Admin hết hạn!', 'error');
                 const data = await res.json().catch(() => ({}));
                 if (!res.ok || !data.ok) return showToast(data.error || 'Không thể xử lý đơn nạp!', 'error');
                 if (data.weeklyLeaderboard) state.weeklyLeaderboard = data.weeklyLeaderboard;
-                await loadAdminDeposits();
-                await loadAdminUsers();
-                renderLeaderboard();
+                await loadAdminDeposits(); await loadAdminUsers(); renderLeaderboard();
                 showToast(action === 'approve' ? `Đã duyệt đơn nạp ${reqId} & lên BXH tuần!` : `Đã từ chối đơn nạp ${reqId}.`);
-            } catch (e) {
-                showToast('Lỗi kết nối Worker!', 'error');
-            }
+            } catch (e) { showToast('Lỗi kết nối Worker!', 'error'); }
         }
 
-        function updateAdminQrPreview() {
-            const url = (document.getElementById('setting-qr-url')?.value || '').trim() || DEFAULT_QR;
-            const prev = document.getElementById('adm-qr-preview');
-            if (prev) prev.src = url;
-        }
+        function updateAdminQrPreview() { document.getElementById('adm-qr-preview').src = (document.getElementById('setting-qr-url')?.value || '').trim() || DEFAULT_QR; }
 
         function loadAdminSettings() {
             document.getElementById('setting-brand-name').value = state.settings.brandName;
             document.getElementById('setting-default-prefix').value = state.settings.defaultPrefix;
             document.getElementById('setting-qr-url').value = state.settings.qrUrl || DEFAULT_QR;
-            const linksTitleEl = document.getElementById('setting-links-title');
-            if (linksTitleEl) linksTitleEl.value = state.settings.linksTitle || DEFAULT_LINKS_TITLE;
+            document.getElementById('setting-links-title').value = state.settings.linksTitle || DEFAULT_LINKS_TITLE;
             adminDraftLinks = (Array.isArray(state.settings.externalLinks) ? state.settings.externalLinks : []).map(item => ({ label: item?.label || '', url: item?.url || '', color: item?.color || 'cyan' }));
-            renderAdminExternalLinksEditor();
-            updateAdminQrPreview();
+            renderAdminExternalLinksEditor(); updateAdminQrPreview();
             const ann = state.settings.announcement || DEFAULT_ANNOUNCEMENT;
-            const annTitle = document.getElementById('setting-ann-title');
-            const annContent = document.getElementById('setting-ann-content');
-            const annEnabled = document.getElementById('setting-ann-enabled');
-            if (annTitle) annTitle.value = ann.title || 'Thông báo';
-            if (annContent) annContent.value = ann.content || '';
-            if (annEnabled) annEnabled.checked = ann.enabled !== false;
+            document.getElementById('setting-ann-title').value = ann.title || 'Thông báo';
+            document.getElementById('setting-ann-content').value = ann.content || '';
+            document.getElementById('setting-ann-enabled').checked = ann.enabled !== false;
         }
 
         function saveAdminSettings() {
@@ -2017,238 +1548,104 @@ html_code = r'''<!DOCTYPE html>
         function syncDraftLinksFromDom() {
             const rows = document.querySelectorAll('#admin-external-links-editor .adm-link-row');
             if (!rows.length) return;
-            adminDraftLinks = Array.from(rows).map(row => ({
-                label: row.querySelector('.adm-link-label')?.value || '',
-                url: row.querySelector('.adm-link-url')?.value || '',
-                color: row.querySelector('.adm-link-color')?.value || 'cyan'
-            }));
+            adminDraftLinks = Array.from(rows).map(row => ({ label: row.querySelector('.adm-link-label')?.value || '', url: row.querySelector('.adm-link-url')?.value || '', color: row.querySelector('.adm-link-color')?.value || 'cyan' }));
         }
-
         function renderAdminExternalLinksEditor() {
-            const container = document.getElementById('admin-external-links-editor');
-            if (!container) return;
-            if (!adminDraftLinks.length) {
-                container.innerHTML = '<div class="text-center py-4 text-slate-500 text-xs bg-[#090d1a] rounded-xl border border-dashed border-slate-800">Chưa có link nào. Bấm "+ Thêm Link" để thêm mới.</div>';
-                return;
-            }
-            container.innerHTML = adminDraftLinks.map((item, idx) => {
-                const color = LINK_COLOR_CLASSES[item.color] ? item.color : 'cyan';
-                return `<div class="adm-link-row grid grid-cols-1 sm:grid-cols-12 gap-2 items-center bg-[#090d1a] p-2.5 rounded-xl border border-slate-800">
-                    <input type="text" value="${escapeHtml(item.label)}" placeholder="Tên hiển thị (vd: nhatxu.net)" class="adm-link-label sm:col-span-4 h-9 px-2.5 rounded-lg bg-[#111629] border border-slate-700 text-xs font-bold text-white focus:outline-none focus:border-cyan-400">
-                    <input type="text" value="${escapeHtml(item.url)}" placeholder="https://nhatxu.net" class="adm-link-url sm:col-span-5 h-9 px-2.5 rounded-lg bg-[#111629] border border-slate-700 text-xs font-mono text-cyan-300 focus:outline-none focus:border-cyan-400">
-                    <select class="adm-link-color sm:col-span-2 h-9 px-2 rounded-lg bg-[#111629] border border-slate-700 text-xs text-white">
-                        <option value="cyan" ${color === 'cyan' ? 'selected' : ''}>Xanh</option>
-                        <option value="violet" ${color === 'violet' ? 'selected' : ''}>Tím</option>
-                        <option value="emerald" ${color === 'emerald' ? 'selected' : ''}>Ngọc</option>
-                        <option value="amber" ${color === 'amber' ? 'selected' : ''}>Vàng</option>
-                    </select>
-                    <button type="button" onclick="adminRemoveExternalLinkRow(${idx})" class="sm:col-span-1 h-9 px-2 rounded-lg bg-rose-600/80 hover:bg-rose-500 text-white text-xs font-bold cursor-pointer" title="Xóa link"><i class="fa-solid fa-trash"></i></button>
-                </div>`;
-            }).join('');
+            const c = document.getElementById('admin-external-links-editor');
+            if (!adminDraftLinks.length) { c.innerHTML = '<div class="text-center py-4 text-slate-500 text-xs bg-[#090d1a] rounded-xl border border-dashed border-slate-800">Chưa có link nào.</div>'; return; }
+            c.innerHTML = adminDraftLinks.map((item, idx) => `<div class="adm-link-row grid grid-cols-1 sm:grid-cols-12 gap-2 items-center bg-[#090d1a] p-2.5 rounded-xl border border-slate-800"><input type="text" value="${escapeHtml(item.label)}" placeholder="Tên hiển thị" class="adm-link-label sm:col-span-4 h-9 px-2.5 rounded-lg bg-[#111629] border border-slate-700 text-xs font-bold text-white"><input type="text" value="${escapeHtml(item.url)}" placeholder="https://..." class="adm-link-url sm:col-span-5 h-9 px-2.5 rounded-lg bg-[#111629] border border-slate-700 text-xs font-mono text-cyan-300"><select class="adm-link-color sm:col-span-2 h-9 px-2 rounded-lg bg-[#111629] border border-slate-700 text-xs text-white"><option value="cyan" ${item.color === 'cyan' ? 'selected' : ''}>Xanh</option><option value="violet" ${item.color === 'violet' ? 'selected' : ''}>Tím</option><option value="emerald" ${item.color === 'emerald' ? 'selected' : ''}>Ngọc</option><option value="amber" ${item.color === 'amber' ? 'selected' : ''}>Vàng</option></select><button type="button" onclick="adminRemoveExternalLinkRow(${idx})" class="sm:col-span-1 h-9 px-2 rounded-lg bg-rose-600/80 hover:bg-rose-500 text-white text-xs font-bold cursor-pointer"><i class="fa-solid fa-trash"></i></button></div>`).join('');
         }
-
-        function adminAddExternalLinkRow() {
-            syncDraftLinksFromDom();
-            const palette = ['cyan', 'violet', 'emerald', 'amber'];
-            adminDraftLinks.push({ label: '', url: '', color: palette[adminDraftLinks.length % palette.length] });
-            renderAdminExternalLinksEditor();
-        }
-
-        function adminRemoveExternalLinkRow(idx) {
-            syncDraftLinksFromDom();
-            adminDraftLinks.splice(idx, 1);
-            renderAdminExternalLinksEditor();
-        }
+        function adminAddExternalLinkRow() { syncDraftLinksFromDom(); adminDraftLinks.push({ label: '', url: '', color: ['cyan', 'violet', 'emerald', 'amber'][adminDraftLinks.length % 4] }); renderAdminExternalLinksEditor(); }
+        function adminRemoveExternalLinkRow(idx) { syncDraftLinksFromDom(); adminDraftLinks.splice(idx, 1); renderAdminExternalLinksEditor(); }
 
         async function saveAdminExternalLinks() {
             const title = (document.getElementById('setting-links-title')?.value || '').trim() || DEFAULT_LINKS_TITLE;
             syncDraftLinksFromDom();
             const cleaned = [];
             for (let i = 0; i < adminDraftLinks.length; i++) {
-                const rawLabel = String(adminDraftLinks[i].label || '').trim();
-                const rawUrl = String(adminDraftLinks[i].url || '').trim();
-                const rawColor = LINK_COLOR_CLASSES[adminDraftLinks[i].color] ? adminDraftLinks[i].color : 'cyan';
+                const rawLabel = String(adminDraftLinks[i].label || '').trim(), rawUrl = String(adminDraftLinks[i].url || '').trim();
                 if (!rawLabel && !rawUrl) continue;
                 const safeUrl = normalizeExternalUrl(rawUrl);
                 if (!safeUrl) return showToast(`Link ở dòng ${i + 1} không hợp lệ!`, 'error');
-                let finalLabel = rawLabel;
-                if (!finalLabel) { try { finalLabel = new URL(safeUrl).hostname.replace(/^www\./, ''); } catch (e) { finalLabel = safeUrl; } }
-                cleaned.push({ label: finalLabel, url: safeUrl, color: rawColor });
+                cleaned.push({ label: rawLabel || new URL(safeUrl).hostname.replace(/^www\./, ''), url: safeUrl, color: LINK_COLOR_CLASSES[adminDraftLinks[i].color] ? adminDraftLinks[i].color : 'cyan' });
             }
-            state.settings.linksTitle = title;
-            state.settings.externalLinks = cleaned;
-            adminDraftLinks = cleaned.map(item => ({ ...item }));
+            state.settings.linksTitle = title; state.settings.externalLinks = cleaned; adminDraftLinks = cleaned.map(x => ({ ...x }));
             saveAll(); renderExternalLinks(); renderAdminExternalLinksEditor();
             try {
-                const res = await fetch(`${WORKER_API_URL}/api/admin/links`, {
-                    method: 'POST', headers: getAdminHeaders(true),
-                    body: JSON.stringify({ linksTitle: title, externalLinks: cleaned })
-                });
-                if (res.status === 401) return showToast('Phiên Admin hết hạn!', 'error');
+                const res = await fetch(`${WORKER_API_URL}/api/admin/links`, { method: 'POST', headers: getAdminHeaders(true), body: JSON.stringify({ linksTitle: title, externalLinks: cleaned }) });
                 if (!res.ok) return showToast('Lỗi lưu liên kết lên server!', 'error');
                 showToast('Đã lưu & đồng bộ ô link ra toàn hệ thống!');
-            } catch (e) {
-                showToast('Lỗi kết nối Worker!', 'error');
-            }
+            } catch (e) { showToast('Lỗi kết nối Worker!', 'error'); }
         }
 
         async function loadAdminUsers() {
             try {
                 const res = await fetch(`${WORKER_API_URL}/api/admin/users`, { headers: getAdminHeaders(), cache: 'no-store' });
-                if (res.status === 401) { showToast('Phiên Admin đã hết hạn, vui lòng đăng nhập lại!', 'error'); return false; }
+                if (res.status === 401) { showToast('Phiên Admin đã hết hạn!', 'error'); return false; }
                 const data = await res.json();
                 if (data && data.ok && Array.isArray(data.users)) {
-                    state.users = data.users.map(u => ({
-                        username: u.username,
-                        role: u.role === 'ctv' ? 'ctv' : 'retail',
-                        balance: Number(u.balance) || 0,
-                        totalDeposited: Number(u.totalDeposited) || 0,
-                        totalSpent: Number(u.totalSpent) || 0,
-                        keysPurchased: Number(u.keysPurchased) || 0,
-                        history: Array.isArray(u.history) ? u.history : [],
-                        purchasedKeys: u.purchasedKeys || { retail: [], ctv: [] },
-                        createdAt: u.createdAt || ''
-                    }));
-                    renderAdminUsers();
-                    renderLeaderboard();
-                    return true;
+                    state.users = data.users.map(u => ({ username: u.username, role: u.role === 'ctv' ? 'ctv' : 'retail', balance: Number(u.balance) || 0, totalDeposited: Number(u.totalDeposited) || 0, totalSpent: Number(u.totalSpent) || 0, keysPurchased: Number(u.keysPurchased) || 0, history: Array.isArray(u.history) ? u.history : [], purchasedKeys: u.purchasedKeys || { retail: [], ctv: [] }, createdAt: u.createdAt || '' }));
+                    renderAdminUsers(); renderLeaderboard(); return true;
                 }
             } catch (e) {}
-            renderAdminUsers();
-            return false;
+            renderAdminUsers(); return false;
         }
 
         function renderAdminUsers() {
             const customerUsers = state.users.filter(u => u && u.username !== DEFAULT_ADMIN_USER && u.role !== 'admin');
-            const total = customerUsers.length;
-            const ctvCount = customerUsers.filter(u => u.role === 'ctv').length;
-            const retailCount = total - ctvCount;
-
+            const total = customerUsers.length, ctvCount = customerUsers.filter(u => u.role === 'ctv').length;
             document.getElementById('admin-users-badge').textContent = total;
             document.getElementById('adm-stat-total-users').textContent = total;
-            document.getElementById('adm-stat-retail-users').textContent = retailCount;
+            document.getElementById('adm-stat-retail-users').textContent = total - ctvCount;
             document.getElementById('adm-stat-ctv-users').textContent = ctvCount;
-
             const q = (document.getElementById('admin-user-search')?.value || '').trim().toLowerCase();
             const filtered = customerUsers.filter(u => String(u.username || '').toLowerCase().includes(q));
-            const listEl = document.getElementById('admin-users-list');
-            if (!listEl) return;
-            if (!filtered.length) {
-                listEl.innerHTML = '<div class="text-center py-6 text-slate-500 text-xs">Chưa có tài khoản khách hàng nào.</div>';
-                return;
-            }
-            listEl.innerHTML = filtered.map(u => {
-                const safeU = String(u.username || '').toLowerCase().replace(/[^a-z0-9_]/g, '');
-                const isCTV = u.role === 'ctv';
-                const nextRole = isCTV ? 'retail' : 'ctv';
-                return `
-                <div class="bg-[#090d1a] border ${isCTV ? 'border-amber-500/35' : 'border-slate-800'} rounded-2xl p-3.5 space-y-2.5">
-                    <div class="flex flex-wrap items-center justify-between gap-2">
-                        <div class="flex items-center gap-2 min-w-0">
-                            <span class="w-8 h-8 rounded-lg ${isCTV ? 'bg-amber-500/20 text-amber-300' : 'bg-cyan-500/15 text-cyan-300'} font-extrabold text-xs flex items-center justify-center shrink-0">${escapeHtml(safeU.charAt(0).toUpperCase())}</span>
-                            <div class="min-w-0">
-                                <div class="flex items-center gap-1.5 flex-wrap">
-                                    <span class="font-bold text-white text-xs truncate">${escapeHtml(safeU)}</span>
-                                    <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${isCTV ? 'bg-amber-500/20 text-amber-300 border border-amber-500/40' : 'bg-cyan-500/15 text-cyan-300 border border-cyan-500/30'}">${isCTV ? 'CTV Đại Lý' : 'Khách Lẻ'}</span>
-                                </div>
-                                <div class="text-[10px] text-slate-400 font-mono">
-                                    Số dư: <span class="text-emerald-400 font-bold">${formatVND(u.balance)}</span>
-                                    • Đã nạp: ${formatVND(u.totalDeposited)}
-                                    ${u.createdAt ? ` • ${escapeHtml(u.createdAt)}` : ''}
-                                </div>
-                            </div>
-                        </div>
-                        <div class="flex items-center gap-1.5">
-                            <button data-user="${safeU}" data-role="${nextRole}" onclick="adminChangeUserRole(this)" class="px-3 py-1.5 rounded-xl text-[11px] font-extrabold transition-all cursor-pointer ${isCTV ? 'bg-slate-700 hover:bg-cyan-500 hover:text-slate-950 text-slate-100' : 'bg-amber-400 hover:bg-amber-300 text-slate-950'}">
-                                <i class="fa-solid ${isCTV ? 'fa-arrow-down' : 'fa-arrow-up'} mr-1"></i>${isCTV ? 'Hạ hạng Khách Lẻ' : 'Nâng hạng CTV'}
-                            </button>
-                            <button data-user="${safeU}" onclick="adminDeleteUser(this)" class="px-2.5 py-1.5 rounded-xl bg-rose-600/85 hover:bg-rose-500 text-white text-[11px] font-extrabold transition-all cursor-pointer" title="Xóa tài khoản">
-                                <i class="fa-solid fa-trash"></i>
-                            </button>
-                        </div>
-                    </div>
-                    <div class="grid grid-cols-1 sm:grid-cols-12 gap-1.5 pt-2 border-t border-slate-800/80">
-                        <input id="adm-bal-amt-${safeU}" type="number" min="1" step="1000" placeholder="Số tiền (VNĐ)..." class="sm:col-span-4 h-9 px-2.5 rounded-lg bg-[#111629] border border-slate-700 font-mono text-xs text-white focus:outline-none focus:border-emerald-400">
-                        <input id="adm-bal-note-${safeU}" type="text" placeholder="Ghi chú (tùy chọn)..." class="sm:col-span-4 h-9 px-2.5 rounded-lg bg-[#111629] border border-slate-700 text-xs text-white focus:outline-none focus:border-cyan-400">
-                        <div class="sm:col-span-4 grid grid-cols-2 gap-1.5">
-                            <button data-user="${safeU}" data-action="add" onclick="adminAdjustUserBalance(this)" class="h-9 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs cursor-pointer">+ Cộng</button>
-                            <button data-user="${safeU}" data-action="sub" onclick="adminAdjustUserBalance(this)" class="h-9 rounded-lg bg-rose-600 hover:bg-rose-500 text-white font-extrabold text-xs cursor-pointer">- Trừ</button>
-                        </div>
-                    </div>
-                </div>`;
-            }).join('');
+            document.getElementById('admin-users-list').innerHTML = filtered.length ? filtered.map(u => {
+                const safeU = String(u.username || '').toLowerCase().replace(/[^a-z0-9_]/g, ''), isCTV = u.role === 'ctv', nextRole = isCTV ? 'retail' : 'ctv';
+                return `<div class="bg-[#090d1a] border ${isCTV ? 'border-amber-500/35' : 'border-slate-800'} rounded-2xl p-3.5 space-y-2.5"><div class="flex flex-wrap items-center justify-between gap-2"><div class="flex items-center gap-2 min-w-0"><span class="w-8 h-8 rounded-lg ${isCTV ? 'bg-amber-500/20 text-amber-300' : 'bg-cyan-500/15 text-cyan-300'} font-extrabold text-xs flex items-center justify-center shrink-0">${escapeHtml(safeU.charAt(0).toUpperCase())}</span><div class="min-w-0"><div class="flex items-center gap-1.5 flex-wrap"><span class="font-bold text-white text-xs truncate">${escapeHtml(safeU)}</span><span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${isCTV ? 'bg-amber-500/20 text-amber-300 border border-amber-500/40' : 'bg-cyan-500/15 text-cyan-300 border border-cyan-500/30'}">${isCTV ? 'CTV Đại Lý' : 'Khách Lẻ'}</span></div><div class="text-[10px] text-slate-400 font-mono">Số dư: <span class="text-emerald-400 font-bold">${formatVND(u.balance)}</span> • Đã nạp: ${formatVND(u.totalDeposited)}</div></div></div><div class="flex items-center gap-1.5"><button data-user="${safeU}" data-role="${nextRole}" onclick="adminChangeUserRole(this)" class="px-3 py-1.5 rounded-xl text-[11px] font-extrabold cursor-pointer ${isCTV ? 'bg-slate-700 hover:bg-cyan-500 hover:text-slate-950 text-slate-100' : 'bg-amber-400 hover:bg-amber-300 text-slate-950'}">${isCTV ? 'Hạ hạng Khách Lẻ' : 'Nâng hạng CTV'}</button><button data-user="${safeU}" onclick="adminDeleteUser(this)" class="px-2.5 py-1.5 rounded-xl bg-rose-600/85 hover:bg-rose-500 text-white text-[11px] font-extrabold cursor-pointer"><i class="fa-solid fa-trash"></i></button></div></div><div class="grid grid-cols-1 sm:grid-cols-12 gap-1.5 pt-2 border-t border-slate-800/80"><input id="adm-bal-amt-${safeU}" type="number" min="1" step="1000" placeholder="Số tiền (VNĐ)..." class="sm:col-span-4 h-9 px-2.5 rounded-lg bg-[#111629] border border-slate-700 font-mono text-xs text-white"><input id="adm-bal-note-${safeU}" type="text" placeholder="Ghi chú..." class="sm:col-span-4 h-9 px-2.5 rounded-lg bg-[#111629] border border-slate-700 text-xs text-white"><div class="sm:col-span-4 grid grid-cols-2 gap-1.5"><button data-user="${safeU}" data-action="add" onclick="adminAdjustUserBalance(this)" class="h-9 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs cursor-pointer">+ Cộng</button><button data-user="${safeU}" data-action="sub" onclick="adminAdjustUserBalance(this)" class="h-9 rounded-lg bg-rose-600 hover:bg-rose-500 text-white font-extrabold text-xs cursor-pointer">- Trừ</button></div></div></div>`;
+            }).join('') : '<div class="text-center py-6 text-slate-500 text-xs">Chưa có tài khoản khách hàng nào.</div>';
         }
 
         async function adminChangeUserRole(btn) {
-            const username = btn?.dataset?.user;
-            const newRole = btn?.dataset?.role === 'ctv' ? 'ctv' : 'retail';
-            if (!username) return;
-            btn.disabled = true;
+            const username = btn?.dataset?.user, newRole = btn?.dataset?.role === 'ctv' ? 'ctv' : 'retail';
+            if (!username) return; btn.disabled = true;
             try {
-                const res = await fetch(`${WORKER_API_URL}/api/admin/user-role`, {
-                    method: 'POST', headers: getAdminHeaders(true),
-                    body: JSON.stringify({ username, role: newRole })
-                });
+                const res = await fetch(`${WORKER_API_URL}/api/admin/user-role`, { method: 'POST', headers: getAdminHeaders(true), body: JSON.stringify({ username, role: newRole }) });
                 const data = await res.json().catch(() => ({}));
                 if (!res.ok || !data.ok) return showToast(data.error || 'Không thể cập nhật hạng!', 'error');
-                await loadAdminUsers();
-                await loadAdminVaults();
-                showToast(`Đã ${newRole === 'ctv' ? 'nâng hạng CTV (tạo kho riêng)' : 'hạ hạng Khách Lẻ'} cho ${username}!`);
-            } catch (e) {
-                showToast('Lỗi kết nối Worker!', 'error');
-            } finally { btn.disabled = false; }
+                await loadAdminUsers(); await loadAdminVaults(); showToast(`Đã cập nhật hạng cho ${username}!`);
+            } catch (e) { showToast('Lỗi kết nối Worker!', 'error'); } finally { btn.disabled = false; }
         }
 
         async function adminAdjustUserBalance(btn) {
-            const username = btn?.dataset?.user;
-            const action = btn?.dataset?.action;
-            if (!username || !['add', 'sub'].includes(action)) return;
-            const amtEl = document.getElementById(`adm-bal-amt-${username}`);
-            const noteEl = document.getElementById(`adm-bal-note-${username}`);
-            const amount = Math.round(Number(amtEl?.value) || 0);
-            const customNote = (noteEl?.value || '').trim();
+            const username = btn?.dataset?.user, action = btn?.dataset?.action;
+            const amtEl = document.getElementById(`adm-bal-amt-${username}`), noteEl = document.getElementById(`adm-bal-note-${username}`);
+            const amount = Math.round(Number(amtEl?.value) || 0), customNote = (noteEl?.value || '').trim();
             if (amount <= 0) return showToast('Vui lòng nhập số tiền lớn hơn 0!', 'error');
-
             btn.disabled = true;
             try {
-                const res = await fetch(`${WORKER_API_URL}/api/admin/user-balance`, {
-                    method: 'POST', headers: getAdminHeaders(true),
-                    body: JSON.stringify({ username, action, amount, note: customNote, countWeekly: true })
-                });
+                const res = await fetch(`${WORKER_API_URL}/api/admin/user-balance`, { method: 'POST', headers: getAdminHeaders(true), body: JSON.stringify({ username, action, amount, note: customNote, countWeekly: true }) });
                 const data = await res.json().catch(() => ({}));
                 if (!res.ok || !data.ok) return showToast(data.error || 'Lỗi cập nhật số dư!', 'error');
                 if (data.weeklyLeaderboard) state.weeklyLeaderboard = data.weeklyLeaderboard;
                 if (data.user) mergeServerUser(data.user);
-                if (amtEl) amtEl.value = '';
-                if (noteEl) noteEl.value = '';
-                renderAdminUsers();
-                renderLeaderboard();
-                showToast(`Đã ${action === 'add' ? 'cộng' : 'trừ'} ${formatVND(amount)} cho ${username}${action === 'add' ? ' (đã lên BXH tuần)' : ''}!`);
-            } catch (e) {
-                showToast('Lỗi kết nối Worker!', 'error');
-            } finally { btn.disabled = false; }
+                amtEl.value = ''; noteEl.value = ''; renderAdminUsers(); renderLeaderboard();
+                showToast(`Đã ${action === 'add' ? 'cộng' : 'trừ'} ${formatVND(amount)} cho ${username}!`);
+            } catch (e) { showToast('Lỗi kết nối Worker!', 'error'); } finally { btn.disabled = false; }
         }
 
         async function adminDeleteUser(btn) {
             const username = btn?.dataset?.user;
             if (!username || username === DEFAULT_ADMIN_USER) return;
-            if (!confirm(`Bạn có chắc chắn muốn XÓA VĨNH VIỄN tài khoản "${username}"? Dữ liệu số dư và BXH của tài khoản này sẽ bị xóa.`)) return;
-
+            if (!confirm(`Xóa vĩnh viễn tài khoản "${username}"?`)) return;
             btn.disabled = true;
             try {
-                const res = await fetch(`${WORKER_API_URL}/api/admin/user-delete`, {
-                    method: 'POST', headers: getAdminHeaders(true),
-                    body: JSON.stringify({ username })
-                });
+                const res = await fetch(`${WORKER_API_URL}/api/admin/user-delete`, { method: 'POST', headers: getAdminHeaders(true), body: JSON.stringify({ username }) });
                 const data = await res.json().catch(() => ({}));
                 if (!res.ok || !data.ok) return showToast(data.error || 'Không thể xóa tài khoản!', 'error');
                 if (data.weeklyLeaderboard) state.weeklyLeaderboard = data.weeklyLeaderboard;
-                await loadAdminUsers();
-                await loadAdminVaults();
-                showToast(`Đã xóa tài khoản "${username}"!`);
-            } catch (e) {
-                showToast('Lỗi kết nối Worker!', 'error');
-            } finally { btn.disabled = false; }
+                await loadAdminUsers(); await loadAdminVaults(); showToast(`Đã xóa tài khoản "${username}"!`);
+            } catch (e) { showToast('Lỗi kết nối Worker!', 'error'); } finally { btn.disabled = false; }
         }
 
         function openModal(id) { const m = document.getElementById(id); m.classList.remove('hidden'); m.classList.add('flex'); }
@@ -2262,40 +1659,20 @@ html_code = r'''<!DOCTYPE html>
             document.querySelectorAll('.theme-icon').forEach(i => i.className = isLight ? 'theme-icon fa-solid fa-moon text-violet-600 text-sm' : 'theme-icon fa-solid fa-sun text-amber-400 text-sm');
         }
 
-        // ==================== INIT ====================
         (async function init() {
             applyBrand();
-            if (state.currentUser === DEFAULT_ADMIN_USER && localStorage.getItem('ldu_admin_token')) {
-                state.isAdminSession = true;
-            } else if (state.currentUser && localStorage.getItem('ldu_user_token')) {
-                state.isAdminSession = false;
-            } else {
-                state.currentUser = '';
-                state.isAdminSession = false;
-            }
+            if (state.currentUser === DEFAULT_ADMIN_USER && localStorage.getItem('ldu_admin_token')) state.isAdminSession = true;
+            else if (state.currentUser && localStorage.getItem('ldu_user_token')) state.isAdminSession = false;
+            else { state.currentUser = ''; state.isAdminSession = false; }
             updateAuthUI();
             await loadBootstrapFromServer();
-            if (isCurrentUserAdmin()) {
-                await Promise.all([loadAdminUsers(), loadAdminDeposits(), loadAdminVaults()]);
-                switchTab('admin');
-            } else if (state.currentUser) {
+            if (isCurrentUserAdmin()) { await Promise.all([loadAdminUsers(), loadAdminDeposits(), loadAdminVaults()]); switchTab('admin'); }
+            else if (state.currentUser) {
                 const ok = await syncCurrentUserFromServer();
-                if (!ok) {
-                    state.currentUser = '';
-                    updateAuthUI();
-                    openAuthModal('login');
-                } else {
-                    switchRole(getEffectiveRole(), true);
-                    showAnnouncementIfEnabled();
-                }
-            } else {
-                openAuthModal('login');
-            }
+                if (!ok) { state.currentUser = ''; updateAuthUI(); openAuthModal('login'); }
+                else { switchRole(getEffectiveRole(), true); showAnnouncementIfEnabled(); }
+            } else openAuthModal('login');
         })();
     </script>
 </body>
-</html>'''
-
-with open('index.html', 'w', encoding='utf-8') as f:
-    f.write(html_code)
-print('Saved index.html, bytes:', len(html_code.encode('utf-8')))
+</html>
